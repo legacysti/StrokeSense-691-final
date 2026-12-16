@@ -1,0 +1,297 @@
+{
+  "config": "A_hip",
+  "seeds": 5,
+  "clips": 1980,
+  "temperatures": {
+    "median": 1.194,
+    "min": 0.843,
+    "max": 1.458,
+    "per_model": [
+      {
+        "model": "s0_f0",
+        "temperature": 1.048
+      },
+      {
+        "model": "s0_f1",
+        "temperature": 1.291
+      },
+      {
+        "model": "s0_f2",
+        "temperature": 1.039
+      },
+      {
+        "model": "s0_f3",
+        "temperature": 1.215
+      },
+      {
+        "model": "s0_f4",
+        "temperature": 1.194
+      },
+      {
+        "model": "s1_f0",
+        "temperature": 1.236
+      },
+      {
+        "model": "s1_f1",
+        "temperature": 1.348
+      },
+      {
+        "model": "s1_f2",
+        "temperature": 0.843
+      },
+      {
+        "model": "s1_f3",
+        "temperature": 1.143
+      },
+      {
+        "model": "s1_f4",
+        "temperature": 1.153
+      },
+      {
+        "model": "s2_f0",
+        "temperature": 1.458
+      },
+      {
+        "model": "s2_f1",
+        "temperature": 1.123
+      },
+      {
+        "model": "s2_f2",
+        "temperature": 1.163
+      },
+      {
+        "model": "s2_f3",
+        "temperature": 1.204
+      },
+      {
+        "model": "s2_f4",
+        "temperature": 1.258
+      },
+      {
+        "model": "s3_f0",
+        "temperature": 1.048
+      },
+      {
+        "model": "s3_f1",
+        "temperature": 1.048
+      },
+      {
+        "model": "s3_f2",
+        "temperature": 1.291
+      },
+      {
+        "model": "s3_f3",
+        "temperature": 1.247
+      },
+      {
+        "model": "s3_f4",
+        "temperature": 1.36
+      },
+      {
+        "model": "s4_f0",
+        "temperature": 1.163
+      },
+      {
+        "model": "s4_f1",
+        "temperature": 1.215
+      },
+      {
+        "model": "s4_f2",
+        "temperature": 1.076
+      },
+      {
+        "model": "s4_f3",
+        "temperature": 1.236
+      },
+      {
+        "model": "s4_f4",
+        "temperature": 1.153
+      }
+    ]
+  },
+  "single_model_mean_over_seeds": {
+    "raw": {
+      "acc": 0.6963,
+      "ece": 0.1028,
+      "mean_conf": 0.7957
+    },
+    "calibrated": {
+      "acc": 0.6963,
+      "ece": 0.0533,
+      "mean_conf": 0.7421
+    }
+  },
+  "ensemble_5": {
+    "raw": {
+      "acc": 0.7419,
+      "ece": 0.0207,
+      "mean_conf": 0.7368,
+      "error_detection_auroc": 0.7825
+    },
+    "calibrated": {
+      "acc": 0.7439,
+      "ece": 0.0515,
+      "mean_conf": 0.6925,
+      "error_detection_auroc": 0.7811
+    }
+  },
+  "uncertain_cutoff": {
+    "rule": "upper edge of the highest-confidence decile with accuracy < 0.5 (calibrated 5-model ensemble, THETIS held-out players)",
+    "value": 0.4046,
+    "share_below": 0.1,
+    "acc_below": 0.3939,
+    "acc_above": 0.7828
+  },
+  "deciles": [
+    {
+      "decile": 0,
+      "lo": 0.173,
+      "hi": 0.4046,
+      "acc": 0.3939,
+      "n": 198
+    },
+    {
+      "decile": 1,
+      "lo": 0.4057,
+      "hi": 0.4827,
+      "acc": 0.5202,
+      "n": 198
+    },
+    {
+      "decile": 2,
+      "lo": 0.4829,
+      "hi": 0.5606,
+      "acc": 0.5707,
+      "n": 198
+    },
+    {
+      "decile": 3,
+      "lo": 0.5606,
+      "hi": 0.635,
+      "acc": 0.6869,
+      "n": 198
+    },
+    {
+      "decile": 4,
+      "lo": 0.6352,
+      "hi": 0.7075,
+      "acc": 0.7424,
+      "n": 198
+    },
+    {
+      "decile": 5,
+      "lo": 0.7081,
+      "hi": 0.7951,
+      "acc": 0.8081,
+      "n": 198
+    },
+    {
+      "decile": 6,
+      "lo": 0.7955,
+      "hi": 0.8623,
+      "acc": 0.8939,
+      "n": 198
+    },
+    {
+      "decile": 7,
+      "lo": 0.8626,
+      "hi": 0.9051,
+      "acc": 0.9242,
+      "n": 198
+    },
+    {
+      "decile": 8,
+      "lo": 0.9055,
+      "hi": 0.944,
+      "acc": 0.9343,
+      "n": 198
+    },
+    {
+      "decile": 9,
+      "lo": 0.9441,
+      "hi": 0.9852,
+      "acc": 0.9646,
+      "n": 198
+    }
+  ],
+  "uncertain_cutoff_raw_ensemble": {
+    "rule": "same decile rule on the raw (uncalibrated) 5-model ensemble",
+    "status": "LOCKED choice (mo, 2026-12-01 09:57): declared deviation from PRD 1f",
+    "value": 0.5225,
+    "share_below": 0.2,
+    "acc_below": 0.4293,
+    "acc_above": 0.8201
+  },
+  "deciles_raw_ensemble": [
+    {
+      "decile": 0,
+      "lo": 0.1845,
+      "hi": 0.4399,
+      "acc": 0.3769,
+      "n": 199
+    },
+    {
+      "decile": 1,
+      "lo": 0.4399,
+      "hi": 0.5225,
+      "acc": 0.4822,
+      "n": 197
+    },
+    {
+      "decile": 2,
+      "lo": 0.5227,
+      "hi": 0.604,
+      "acc": 0.601,
+      "n": 198
+    },
+    {
+      "decile": 3,
+      "lo": 0.6043,
+      "hi": 0.6935,
+      "acc": 0.6717,
+      "n": 198
+    },
+    {
+      "decile": 4,
+      "lo": 0.6936,
+      "hi": 0.7668,
+      "acc": 0.7677,
+      "n": 198
+    },
+    {
+      "decile": 5,
+      "lo": 0.7671,
+      "hi": 0.852,
+      "acc": 0.798,
+      "n": 198
+    },
+    {
+      "decile": 6,
+      "lo": 0.8536,
+      "hi": 0.9131,
+      "acc": 0.9091,
+      "n": 198
+    },
+    {
+      "decile": 7,
+      "lo": 0.9134,
+      "hi": 0.9522,
+      "acc": 0.9192,
+      "n": 198
+    },
+    {
+      "decile": 8,
+      "lo": 0.9522,
+      "hi": 0.975,
+      "acc": 0.9293,
+      "n": 198
+    },
+    {
+      "decile": 9,
+      "lo": 0.975,
+      "hi": 0.9947,
+      "acc": 0.9646,
+      "n": 198
+    }
+  ]
+}

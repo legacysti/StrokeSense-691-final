@@ -1,0 +1,15 @@
+{
+  "_note": "Stage 1 lab runs (PRD 5: 1a ablations, 1b learning curve, plus the no-augmentation comparison). THETIS only, 5 seeds x 5-fold by player. 'input': hip = current (mid-hip centre), shoulder = mid-shoulder centre, upper = legs removed (joints 11-16 set to 0). 'train_frac': share of each fold's training players kept (stratified by skill). Learning-curve runs use the input chosen by the ablation rule (lab_decide.py ablation).",
+  "ablation": {
+    "A_hip": {"input": "hip", "aug": "aug_final.json"},
+    "B_shoulder": {"input": "shoulder", "aug": "aug_final.json"},
+    "C_upper": {"input": "upper", "aug": "aug_final.json"},
+    "A_hip_noaug": {"input": "hip", "aug": null}
+  },
+  "learning_curve": {
+    "LC_25": {"train_frac": 0.25, "aug": "aug_final.json"},
+    "LC_50": {"train_frac": 0.50, "aug": "aug_final.json"},
+    "LC_75": {"train_frac": 0.75, "aug": "aug_final.json"}
+  },
+  "seeds": 5
+}

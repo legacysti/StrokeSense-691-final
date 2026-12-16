@@ -1,0 +1,127 @@
+{
+  "preds": "results/preds_court_rtmpose.csv",
+  "n": 366,
+  "by_condition": {
+    "ball": {
+      "n": 175,
+      "quality_mean": 0.9595514358544619,
+      "acc_by_tercile": {
+        "low": [
+          0.7586206896551724,
+          0.6551724137931034,
+          0.8620689655172413
+        ],
+        "mid": [
+          0.8103448275862069,
+          0.7068965517241379,
+          0.9137931034482759
+        ],
+        "high": [
+          0.7627118644067796,
+          0.6440677966101694,
+          0.864830508474574
+        ]
+      },
+      "quality_range_by_tercile": {
+        "low": {
+          "min": 0.915,
+          "max": 0.959
+        },
+        "mid": {
+          "min": 0.959,
+          "max": 0.964
+        },
+        "high": {
+          "min": 0.964,
+          "max": 0.973
+        }
+      },
+      "logreg_quality_coef": -0.9081839748072157,
+      "per_stroke_quality": {
+        "backhand": 0.955,
+        "backhand2h": 0.961,
+        "bslice": 0.958,
+        "bvolley": 0.965,
+        "foreflat": 0.958,
+        "foreopen": 0.963,
+        "fslice": 0.967,
+        "fvolley": 0.968,
+        "serflat": 0.944
+      },
+      "per_stroke_acc": {
+        "backhand": 1.0,
+        "backhand2h": 1.0,
+        "bslice": 0.389,
+        "bvolley": 0.905,
+        "foreflat": 0.852,
+        "foreopen": 1.0,
+        "fslice": 0.737,
+        "fvolley": 0.684,
+        "serflat": 0.45
+      }
+    },
+    "shadow": {
+      "n": 91,
+      "quality_mean": 0.95520375934176,
+      "acc_by_tercile": {
+        "low": [
+          0.8666666666666667,
+          0.7333333333333333,
+          0.9666666666666667
+        ],
+        "mid": [
+          0.6666666666666666,
+          0.5,
+          0.8333333333333334
+        ],
+        "high": [
+          0.7419354838709677,
+          0.5806451612903226,
+          0.8717741935483827
+        ]
+      },
+      "quality_range_by_tercile": {
+        "low": {
+          "min": 0.92,
+          "max": 0.951
+        },
+        "mid": {
+          "min": 0.951,
+          "max": 0.963
+        },
+        "high": {
+          "min": 0.963,
+          "max": 0.973
+        }
+      },
+      "logreg_quality_coef": -0.5515767405211262,
+      "per_stroke_quality": {
+        "backhand": 0.945,
+        "backhand2h": 0.953,
+        "bslice": 0.952,
+        "bvolley": 0.961,
+        "foreflat": 0.954,
+        "foreopen": 0.965,
+        "fslice": 0.963,
+        "fvolley": 0.969,
+        "serflat": 0.941
+      },
+      "per_stroke_acc": {
+        "backhand": 1.0,
+        "backhand2h": 1.0,
+        "bslice": 0.182,
+        "bvolley": 0.9,
+        "foreflat": 1.0,
+        "foreopen": 1.0,
+        "fslice": 1.0,
+        "fvolley": 0.273,
+        "serflat": 0.6
+      }
+    }
+  },
+  "rule_check_overall": {
+    "lab_acc_9": 0.753,
+    "court_top_tercile_acc": 0.7627118644067796,
+    "top_tercile_within_10pts_of_lab": true
+  }
+}

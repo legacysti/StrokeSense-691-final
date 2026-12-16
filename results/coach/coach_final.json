@@ -1,0 +1,662 @@
+{
+  "lock": "2026-12-01T10:09:27-10:00",
+  "contact": "data/contact_clean.csv",
+  "tier": "A (seen before; reported as a clean re-run)",
+  "measures_changed_vs_old": {
+    "court_groundstrokes": 245,
+    "turn_value_changed": 25,
+    "median_abs_change_deg_where_changed": 16.4,
+    "turn_verdict_changed": 11,
+    "verdict_changes_by_condition": {
+      "ball": 6,
+      "fault": 3,
+      "shadow": 2
+    },
+    "serve_values_changed": 0
+  },
+  "verdict_summary_court": [
+    {
+      "player": "P1",
+      "stroke": "backhand",
+      "condition": "ball",
+      "check": "turn",
+      "n": 10,
+      "median_turn_deg": 122.2,
+      "reached_side_on": 1.0,
+      "back_showing": 1.0,
+      "verdicts": {
+        "\u2714": 10
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "backhand",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 5,
+      "median_turn_deg": 135.2,
+      "reached_side_on": 1.0,
+      "back_showing": 1.0,
+      "verdicts": {
+        "\u2714": 5
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "backhand2h",
+      "condition": "ball",
+      "check": "turn",
+      "n": 11,
+      "median_turn_deg": 105.8,
+      "reached_side_on": 1.0,
+      "back_showing": 0.0,
+      "verdicts": {
+        "\u2013": 11
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "backhand2h",
+      "condition": "fault",
+      "check": "turn",
+      "n": 18,
+      "median_turn_deg": 105.1,
+      "reached_side_on": 0.67,
+      "back_showing": 0.33,
+      "verdicts": {
+        "\u2716": 6,
+        "\u2013": 6,
+        "\u2714": 6
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "backhand2h",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 5,
+      "median_turn_deg": 102.5,
+      "reached_side_on": 1.0,
+      "back_showing": 0.4,
+      "verdicts": {
+        "\u2013": 3,
+        "\u2714": 2
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "bslice",
+      "condition": "ball",
+      "check": "turn",
+      "n": 10,
+      "median_turn_deg": 113.4,
+      "reached_side_on": 1.0,
+      "back_showing": 0.9,
+      "verdicts": {
+        "\u2714": 9,
+        "\u2013": 1
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "bslice",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 6,
+      "median_turn_deg": 108.2,
+      "reached_side_on": 1.0,
+      "back_showing": 0.5,
+      "verdicts": {
+        "\u2013": 3,
+        "\u2714": 3
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "foreflat",
+      "condition": "ball",
+      "check": "turn",
+      "n": 16,
+      "median_turn_deg": 112.7,
+      "reached_side_on": 1.0,
+      "back_showing": 0.81,
+      "verdicts": {
+        "\u2714": 13,
+        "\u2013": 3
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "foreflat",
+      "condition": "fault",
+      "check": "turn",
+      "n": 20,
+      "median_turn_deg": 86.1,
+      "reached_side_on": 0.3,
+      "back_showing": 0.05,
+      "verdicts": {
+        "\u2716": 14,
+        "\u2013": 5,
+        "\u2714": 1
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "foreflat",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 10,
+      "median_turn_deg": 113.2,
+      "reached_side_on": 1.0,
+      "back_showing": 0.6,
+      "verdicts": {
+        "\u2714": 6,
+        "\u2013": 4
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "fslice",
+      "condition": "ball",
+      "check": "turn",
+      "n": 10,
+      "median_turn_deg": 76.3,
+      "reached_side_on": 0.0,
+      "back_showing": 0.0,
+      "verdicts": {
+        "\u2716": 10
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "fslice",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 5,
+      "median_turn_deg": 55.3,
+      "reached_side_on": 0.0,
+      "back_showing": 0.0,
+      "verdicts": {
+        "\u2716": 5
+      }
+    },
+    {
+      "player": "P1",
+      "stroke": "serflat",
+      "condition": "ball",
+      "check": "serve",
+      "n": 10,
+      "median_elbow_deg": 179.1,
+      "median_arm_from_vertical": 17.4,
+      "good_contact": 1.0
+    },
+    {
+      "player": "P1",
+      "stroke": "serflat",
+      "condition": "fault",
+      "check": "serve",
+      "n": 15,
+      "median_elbow_deg": 166.5,
+      "median_arm_from_vertical": 39.7,
+      "good_contact": 0.6
+    },
+    {
+      "player": "P1",
+      "stroke": "serflat",
+      "condition": "shadow",
+      "check": "serve",
+      "n": 5,
+      "median_elbow_deg": 173.6,
+      "median_arm_from_vertical": 29.0,
+      "good_contact": 1.0
+    },
+    {
+      "player": "P2",
+      "stroke": "backhand",
+      "condition": "ball",
+      "check": "turn",
+      "n": 10,
+      "median_turn_deg": 128.8,
+      "reached_side_on": 1.0,
+      "back_showing": 1.0,
+      "verdicts": {
+        "\u2714": 10
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "backhand",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 5,
+      "median_turn_deg": 128.8,
+      "reached_side_on": 1.0,
+      "back_showing": 1.0,
+      "verdicts": {
+        "\u2714": 5
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "backhand2h",
+      "condition": "ball",
+      "check": "turn",
+      "n": 10,
+      "median_turn_deg": 122.4,
+      "reached_side_on": 1.0,
+      "back_showing": 1.0,
+      "verdicts": {
+        "\u2714": 10
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "backhand2h",
+      "condition": "fault",
+      "check": "turn",
+      "n": 16,
+      "median_turn_deg": 107.1,
+      "reached_side_on": 0.94,
+      "back_showing": 0.38,
+      "verdicts": {
+        "\u2013": 9,
+        "\u2714": 6,
+        "\u2716": 1
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "backhand2h",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 5,
+      "median_turn_deg": 130.4,
+      "reached_side_on": 1.0,
+      "back_showing": 1.0,
+      "verdicts": {
+        "\u2714": 5
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "bslice",
+      "condition": "ball",
+      "check": "turn",
+      "n": 8,
+      "median_turn_deg": 106.5,
+      "reached_side_on": 1.0,
+      "back_showing": 0.25,
+      "verdicts": {
+        "\u2013": 6,
+        "\u2714": 2
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "bslice",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 5,
+      "median_turn_deg": 110.0,
+      "reached_side_on": 1.0,
+      "back_showing": 0.4,
+      "verdicts": {
+        "\u2013": 3,
+        "\u2714": 2
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "foreflat",
+      "condition": "ball",
+      "check": "turn",
+      "n": 11,
+      "median_turn_deg": 96.5,
+      "reached_side_on": 0.82,
+      "back_showing": 0.0,
+      "verdicts": {
+        "\u2013": 9,
+        "\u2716": 2
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "foreflat",
+      "condition": "fault",
+      "check": "turn",
+      "n": 16,
+      "median_turn_deg": 65.6,
+      "reached_side_on": 0.06,
+      "back_showing": 0.0,
+      "verdicts": {
+        "\u2716": 15,
+        "\u2013": 1
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "foreflat",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 5,
+      "median_turn_deg": 91.9,
+      "reached_side_on": 0.6,
+      "back_showing": 0.0,
+      "verdicts": {
+        "\u2013": 3,
+        "\u2716": 2
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "foreopen",
+      "condition": "ball",
+      "check": "turn",
+      "n": 10,
+      "median_turn_deg": 91.4,
+      "reached_side_on": 0.6,
+      "back_showing": 0.0,
+      "verdicts": {
+        "\u2013": 6,
+        "\u2716": 4
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "foreopen",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 5,
+      "median_turn_deg": 69.6,
+      "reached_side_on": 0.0,
+      "back_showing": 0.0,
+      "verdicts": {
+        "\u2716": 5
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "fslice",
+      "condition": "ball",
+      "check": "turn",
+      "n": 9,
+      "median_turn_deg": 68.5,
+      "reached_side_on": 0.0,
+      "back_showing": 0.0,
+      "verdicts": {
+        "\u2716": 9
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "fslice",
+      "condition": "shadow",
+      "check": "turn",
+      "n": 4,
+      "median_turn_deg": 70.0,
+      "reached_side_on": 0.0,
+      "back_showing": 0.0,
+      "verdicts": {
+        "\u2716": 4
+      }
+    },
+    {
+      "player": "P2",
+      "stroke": "serflat",
+      "condition": "ball",
+      "check": "serve",
+      "n": 10,
+      "median_elbow_deg": 160.3,
+      "median_arm_from_vertical": 16.6,
+      "good_contact": 1.0
+    },
+    {
+      "player": "P2",
+      "stroke": "serflat",
+      "condition": "fault",
+      "check": "serve",
+      "n": 15,
+      "median_elbow_deg": 124.8,
+      "median_arm_from_vertical": 48.1,
+      "good_contact": 0.2
+    },
+    {
+      "player": "P2",
+      "stroke": "serflat",
+      "condition": "shadow",
+      "check": "serve",
+      "n": 5,
+      "median_elbow_deg": 145.5,
+      "median_arm_from_vertical": 24.6,
+      "good_contact": 0.6
+    }
+  ],
+  "blind_review": {
+    "turn_old_values_reproduced": {
+      "n": 24,
+      "pearson": 0.974,
+      "spearman": 0.965,
+      "mean_abs_diff": 8.4,
+      "mean_measure_minus_mo": 5.6
+    },
+    "turn_new_values": {
+      "n": 24,
+      "pearson": 0.946,
+      "spearman": 0.96,
+      "mean_abs_diff": 10.0,
+      "mean_measure_minus_mo": 8.8
+    },
+    "turn_items_whose_measured_frame_moved": [
+      "08",
+      "25",
+      "31"
+    ],
+    "turn_side_on_agreement_new": "23/24",
+    "turn_back_agreement_new": "22/24",
+    "serve_elbow_unchanged": {
+      "n": 8,
+      "pearson": 0.938,
+      "spearman": 0.964,
+      "mean_abs_diff": 11.1,
+      "mean_measure_minus_mo": -8.5
+    },
+    "note": "mo rated the frame shown on his sheet (deepest turn before the OLD contact). Items whose measured frame moved with the new contact compare a new frame with that old rating."
+  },
+  "expert_comparison": {
+    "run": "single run with the clean contact (the 4th run, not confirmatory)",
+    "thetis_sanity_auc_beginner_more_deviant": {
+      "backhand2h": 0.743,
+      "foreflat": 0.625,
+      "serflat": 0.729
+    },
+    "test_A": {
+      "n_cases": 18,
+      "hits": 14,
+      "rank1": 11,
+      "per_fault": {
+        "late_contact": "5/6",
+        "no_unit_turn": "4/6",
+        "short_follow_through": "5/6"
+      },
+      "PASS": true,
+      "cases": [
+        {
+          "stroke": "backhand2h",
+          "player": "P1",
+          "fault": "no_unit_turn",
+          "ratio": 0.871,
+          "hit": false,
+          "rank1": false
+        },
+        {
+          "stroke": "backhand2h",
+          "player": "P1",
+          "fault": "late_contact",
+          "ratio": 1.401,
+          "hit": true,
+          "rank1": false
+        },
+        {
+          "stroke": "backhand2h",
+          "player": "P1",
+          "fault": "short_follow_through",
+          "ratio": 1.766,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "backhand2h",
+          "player": "P2",
+          "fault": "no_unit_turn",
+          "ratio": 1.212,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "backhand2h",
+          "player": "P2",
+          "fault": "late_contact",
+          "ratio": 1.214,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "backhand2h",
+          "player": "P2",
+          "fault": "short_follow_through",
+          "ratio": 1.391,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "foreflat",
+          "player": "P1",
+          "fault": "no_unit_turn",
+          "ratio": 0.717,
+          "hit": false,
+          "rank1": false
+        },
+        {
+          "stroke": "foreflat",
+          "player": "P1",
+          "fault": "late_contact",
+          "ratio": 1.035,
+          "hit": true,
+          "rank1": false
+        },
+        {
+          "stroke": "foreflat",
+          "player": "P1",
+          "fault": "short_follow_through",
+          "ratio": 0.963,
+          "hit": false,
+          "rank1": false
+        },
+        {
+          "stroke": "foreflat",
+          "player": "P2",
+          "fault": "no_unit_turn",
+          "ratio": 1.055,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "foreflat",
+          "player": "P2",
+          "fault": "late_contact",
+          "ratio": 0.975,
+          "hit": false,
+          "rank1": false
+        },
+        {
+          "stroke": "foreflat",
+          "player": "P2",
+          "fault": "short_follow_through",
+          "ratio": 1.166,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "serflat",
+          "player": "P1",
+          "fault": "no_unit_turn",
+          "ratio": 1.184,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "serflat",
+          "player": "P1",
+          "fault": "late_contact",
+          "ratio": 1.298,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "serflat",
+          "player": "P1",
+          "fault": "short_follow_through",
+          "ratio": 1.26,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "serflat",
+          "player": "P2",
+          "fault": "no_unit_turn",
+          "ratio": 1.298,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "serflat",
+          "player": "P2",
+          "fault": "late_contact",
+          "ratio": 1.63,
+          "hit": true,
+          "rank1": true
+        },
+        {
+          "stroke": "serflat",
+          "player": "P2",
+          "fault": "short_follow_through",
+          "ratio": 1.233,
+          "hit": true,
+          "rank1": false
+        }
+      ],
+      "earlier_runs": "locked D0 14/18, addendum 1 15/18, addendum 2 12/18"
+    },
+    "test_B": {
+      "shoulder_turn": {
+        "exploratory": false,
+        "direction_ok": "5/6",
+        "needed": 5,
+        "auc": 0.937,
+        "PASS": true
+      },
+      "follow_through": {
+        "exploratory": false,
+        "direction_ok": "6/6",
+        "needed": 5,
+        "auc": 0.933,
+        "PASS": true
+      },
+      "contact_height": {
+        "exploratory": false,
+        "direction_ok": "2/2",
+        "needed": 2,
+        "auc": 1.0,
+        "PASS": true
+      },
+      "turn_past_side_on": {
+        "exploratory": true,
+        "direction_ok": "6/6",
+        "needed": 5,
+        "auc": 0.921,
+        "PASS": true
+      }
+    }
+  },
+  "minutes": 1.2
+}

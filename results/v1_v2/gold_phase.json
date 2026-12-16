@@ -1,0 +1,137 @@
+{
+  "rule": "contact = |t - annotated contact| <= 6/63 of the clip; serves/smash excluded",
+  "n_frames": {
+    "court": 46,
+    "thetis": 34
+  },
+  "frames_by_phase": {
+    "court": {
+      "contact": 18,
+      "prep": 18,
+      "follow": 10
+    },
+    "thetis": {
+      "prep": 15,
+      "contact": 11,
+      "follow": 8
+    }
+  },
+  "frames_reassigned": {
+    "court": 11,
+    "thetis": 2
+  },
+  "reassignments": [
+    {
+      "domain": "court",
+      "phase": "contact",
+      "phase_annotated": "prep",
+      "n": 3
+    },
+    {
+      "domain": "court",
+      "phase": "follow",
+      "phase_annotated": "contact",
+      "n": 5
+    },
+    {
+      "domain": "court",
+      "phase": "follow",
+      "phase_annotated": "prep",
+      "n": 1
+    },
+    {
+      "domain": "court",
+      "phase": "prep",
+      "phase_annotated": "contact",
+      "n": 1
+    },
+    {
+      "domain": "court",
+      "phase": "prep",
+      "phase_annotated": "follow",
+      "n": 1
+    },
+    {
+      "domain": "thetis",
+      "phase": "contact",
+      "phase_annotated": "prep",
+      "n": 2
+    }
+  ],
+  "pck_by_phase": {
+    "mediapipe": {
+      "court": {
+        "contact": 0.718,
+        "follow": 0.846,
+        "prep": 0.872
+      },
+      "thetis": {
+        "contact": 0.692,
+        "follow": 0.769,
+        "prep": 0.826
+      }
+    },
+    "rtmpose": {
+      "court": {
+        "contact": 0.825,
+        "follow": 0.9,
+        "prep": 0.944
+      },
+      "thetis": {
+        "contact": 0.797,
+        "follow": 0.846,
+        "prep": 0.846
+      }
+    },
+    "vitpose": {
+      "court": {
+        "contact": 0.808,
+        "follow": 0.892,
+        "prep": 0.966
+      },
+      "thetis": {
+        "contact": 0.832,
+        "follow": 0.817,
+        "prep": 0.882
+      }
+    }
+  },
+  "pck_by_phase_wrists": {
+    "mediapipe": {
+      "court": {
+        "contact": 0.583,
+        "follow": 0.95,
+        "prep": 0.833
+      },
+      "thetis": {
+        "contact": 0.5,
+        "follow": 0.938,
+        "prep": 0.767
+      }
+    },
+    "rtmpose": {
+      "court": {
+        "contact": 0.833,
+        "follow": 1.0,
+        "prep": 0.861
+      },
+      "thetis": {
+        "contact": 0.636,
+        "follow": 1.0,
+        "prep": 0.833
+      }
+    },
+    "vitpose": {
+      "court": {
+        "contact": 0.778,
+        "follow": 1.0,
+        "prep": 0.972
+      },
+      "thetis": {
+        "contact": 0.727,
+        "follow": 0.938,
+        "prep": 0.9
+      }
+    }
+  }
+}

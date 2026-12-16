@@ -1,0 +1,104 @@
+{
+  "baseline": "A_hip",
+  "rule": {
+    "min_gain": 0.01,
+    "min_win_share": 0.8
+  },
+  "candidates": {
+    "B_shoulder": {
+      "mean_gain": 0.0136,
+      "wins": 18,
+      "pairs": 25,
+      "win_share": 0.72,
+      "passes": false
+    },
+    "C_upper": {
+      "mean_gain": -0.0226,
+      "wins": 6,
+      "pairs": 25,
+      "win_share": 0.24,
+      "passes": false
+    }
+  },
+  "chosen": "A_hip",
+  "chosen_input": "hip",
+  "summaries": {
+    "A_hip": {
+      "acc": {
+        "mean": 0.6963,
+        "sd_over_seeds": 0.0058,
+        "sd_over_folds": 0.028
+      },
+      "macro_f1": {
+        "mean": 0.6904,
+        "sd_over_seeds": 0.0066,
+        "sd_over_folds": 0.0306
+      },
+      "skill_auc": {
+        "mean": 0.875,
+        "sd_over_seeds": 0.0123,
+        "sd_over_folds": 0.0679
+      }
+    },
+    "B_shoulder": {
+      "acc": {
+        "mean": 0.7099,
+        "sd_over_seeds": 0.011,
+        "sd_over_folds": 0.0327
+      },
+      "macro_f1": {
+        "mean": 0.7047,
+        "sd_over_seeds": 0.0125,
+        "sd_over_folds": 0.0353
+      },
+      "skill_auc": {
+        "mean": 0.8725,
+        "sd_over_seeds": 0.014,
+        "sd_over_folds": 0.0682
+      }
+    },
+    "C_upper": {
+      "acc": {
+        "mean": 0.6736,
+        "sd_over_seeds": 0.0092,
+        "sd_over_folds": 0.0303
+      },
+      "macro_f1": {
+        "mean": 0.6668,
+        "sd_over_seeds": 0.0106,
+        "sd_over_folds": 0.0322
+      },
+      "skill_auc": {
+        "mean": 0.888,
+        "sd_over_seeds": 0.0116,
+        "sd_over_folds": 0.0589
+      }
+    },
+    "A_hip_noaug": {
+      "acc": {
+        "mean": 0.7022,
+        "sd_over_seeds": 0.0074,
+        "sd_over_folds": 0.0345
+      },
+      "macro_f1": {
+        "mean": 0.6976,
+        "sd_over_seeds": 0.0087,
+        "sd_over_folds": 0.0376
+      },
+      "skill_auc": {
+        "mean": 0.8724,
+        "sd_over_seeds": 0.0161,
+        "sd_over_folds": 0.0787
+      }
+    }
+  },
+  "augmentation_vs_none": {
+    "descriptive_only": true,
+    "mean_gain": -0.006,
+    "wins": 10,
+    "pairs": 25,
+    "win_share": 0.4,
+    "passes": false,
+    "skill_auc_change": 0.0026
+  }
+}

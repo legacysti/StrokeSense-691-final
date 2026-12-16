@@ -1,0 +1,479 @@
+{
+  "script": "scripts/baseline_rf_court.py",
+  "written": "2026-12-07T09:51:26+0000",
+  "tier": "A (descriptive; court clips seen before; does not replace the locked encoder result)",
+  "rf": "strokesense.models.baseline_rf (v1 baseline, unchanged, untuned)",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "lab_thetis_5fold_by_player": {
+    "acc": {
+      "rf_mean": 0.6701,
+      "encoder_mean": 0.6963,
+      "encoder_minus_rf": 0.0262,
+      "encoder_wins": "19/25"
+    },
+    "macro_f1": {
+      "rf_mean": 0.6604,
+      "encoder_mean": 0.6904,
+      "encoder_minus_rf": 0.0301,
+      "encoder_wins": "19/25"
+    },
+    "skill_auc": {
+      "rf_mean": 0.8737,
+      "encoder_mean": 0.875,
+      "encoder_minus_rf": 0.0014,
+      "encoder_wins": "14/25"
+    }
+  },
+  "lab_runs": [
+    {
+      "seed": 0,
+      "fold": 0,
+      "n_test": 396,
+      "acc": 0.6919191919191919,
+      "macro_f1": 0.6691787062102499,
+      "skill_auc": 0.8198045267489713,
+      "encoder_acc": 0.6691919191919192,
+      "encoder_macro_f1": 0.6569633038933461,
+      "encoder_skill_auc": 0.812474279835391
+    },
+    {
+      "seed": 0,
+      "fold": 1,
+      "n_test": 396,
+      "acc": 0.6363636363636364,
+      "macro_f1": 0.625474130940148,
+      "skill_auc": 0.9594393004115226,
+      "encoder_acc": 0.702020202020202,
+      "encoder_macro_f1": 0.7069834346896077,
+      "encoder_skill_auc": 0.9787808641975309
+    },
+    {
+      "seed": 0,
+      "fold": 2,
+      "n_test": 396,
+      "acc": 0.702020202020202,
+      "macro_f1": 0.6928093332722128,
+      "skill_auc": 0.8299897119341564,
+      "encoder_acc": 0.7373737373737373,
+      "encoder_macro_f1": 0.7316360057517753,
+      "encoder_skill_auc": 0.9150462962962963
+    },
+    {
+      "seed": 0,
+      "fold": 3,
+      "n_test": 396,
+      "acc": 0.6237373737373737,
+      "macro_f1": 0.6170940902765565,
+      "skill_auc": 0.8066302910052909,
+      "encoder_acc": 0.7095959595959596,
+      "encoder_macro_f1": 0.6994802273927899,
+      "encoder_skill_auc": 0.8059413580246912
+    },
+    {
+      "seed": 0,
+      "fold": 4,
+      "n_test": 396,
+      "acc": 0.6515151515151515,
+      "macro_f1": 0.6421079380499156,
+      "skill_auc": 0.9374228395061729,
+      "encoder_acc": 0.6742424242424242,
+      "encoder_macro_f1": 0.6768456194993333,
+      "encoder_skill_auc": 0.9043724279835391
+    },
+    {
+      "seed": 1,
+      "fold": 0,
+      "n_test": 396,
+      "acc": 0.6464646464646465,
+      "macro_f1": 0.6368283595890589,
+      "skill_auc": 0.7622942386831275,
+      "encoder_acc": 0.7222222222222222,
+      "encoder_macro_f1": 0.7152132432019579,
+      "encoder_skill_auc": 0.8153034979423868
+    },
+    {
+      "seed": 1,
+      "fold": 1,
+      "n_test": 396,
+      "acc": 0.6666666666666666,
+      "macro_f1": 0.6524682576328467,
+      "skill_auc": 0.9020318930041152,
+      "encoder_acc": 0.6944444444444444,
+      "encoder_macro_f1": 0.6875499498428139,
+      "encoder_skill_auc": 0.9126286008230453
+    },
+    {
+      "seed": 1,
+      "fold": 2,
+      "n_test": 396,
+      "acc": 0.7196969696969697,
+      "macro_f1": 0.7124910999151804,
+      "skill_auc": 0.9298115079365079,
+      "encoder_acc": 0.6666666666666666,
+      "encoder_macro_f1": 0.637056268585963,
+      "encoder_skill_auc": 0.9261463844797179
+    },
+    {
+      "seed": 1,
+      "fold": 3,
+      "n_test": 396,
+      "acc": 0.6515151515151515,
+      "macro_f1": 0.647274209531852,
+      "skill_auc": 0.8287808641975309,
+      "encoder_acc": 0.6868686868686869,
+      "encoder_macro_f1": 0.6843121688192128,
+      "encoder_skill_auc": 0.8337448559670781
+    },
+    {
+      "seed": 1,
+      "fold": 4,
+      "n_test": 396,
+      "acc": 0.6742424242424242,
+      "macro_f1": 0.6655189697148125,
+      "skill_auc": 0.9283179012345679,
+      "encoder_acc": 0.7222222222222222,
+      "encoder_macro_f1": 0.7156994703616523,
+      "encoder_skill_auc": 0.9195987654320987
+    },
+    {
+      "seed": 2,
+      "fold": 0,
+      "n_test": 396,
+      "acc": 0.6818181818181818,
+      "macro_f1": 0.6790194659621367,
+      "skill_auc": 0.8675925925925927,
+      "encoder_acc": 0.7121212121212122,
+      "encoder_macro_f1": 0.7205900151564063,
+      "encoder_skill_auc": 0.9131687242798354
+    },
+    {
+      "seed": 2,
+      "fold": 1,
+      "n_test": 396,
+      "acc": 0.6565656565656566,
+      "macro_f1": 0.6317161063963163,
+      "skill_auc": 0.9552469135802469,
+      "encoder_acc": 0.7045454545454546,
+      "encoder_macro_f1": 0.6935452670038895,
+      "encoder_skill_auc": 0.8727127425044091
+    },
+    {
+      "seed": 2,
+      "fold": 2,
+      "n_test": 396,
+      "acc": 0.6742424242424242,
+      "macro_f1": 0.6672704658283642,
+      "skill_auc": 0.851877572016461,
+      "encoder_acc": 0.6691919191919192,
+      "encoder_macro_f1": 0.6647247065437393,
+      "encoder_skill_auc": 0.7969135802469136
+    },
+    {
+      "seed": 2,
+      "fold": 3,
+      "n_test": 396,
+      "acc": 0.6767676767676768,
+      "macro_f1": 0.6764600046239703,
+      "skill_auc": 0.9522376543209876,
+      "encoder_acc": 0.6994949494949495,
+      "encoder_macro_f1": 0.6973724002006834,
+      "encoder_skill_auc": 0.9380787037037037
+    },
+    {
+      "seed": 2,
+      "fold": 4,
+      "n_test": 396,
+      "acc": 0.696969696969697,
+      "macro_f1": 0.68371407302291,
+      "skill_auc": 0.74809670781893,
+      "encoder_acc": 0.696969696969697,
+      "encoder_macro_f1": 0.6811631343762986,
+      "encoder_skill_auc": 0.7589248971193416
+    },
+    {
+      "seed": 3,
+      "fold": 0,
+      "n_test": 396,
+      "acc": 0.75,
+      "macro_f1": 0.7464719233834991,
+      "skill_auc": 0.8548096707818931,
+      "encoder_acc": 0.7297979797979798,
+      "encoder_macro_f1": 0.724897521197093,
+      "encoder_skill_auc": 0.8591820987654322
+    },
+    {
+      "seed": 3,
+      "fold": 1,
+      "n_test": 396,
+      "acc": 0.6818181818181818,
+      "macro_f1": 0.6741900596234703,
+      "skill_auc": 0.8382201646090536,
+      "encoder_acc": 0.7121212121212122,
+      "encoder_macro_f1": 0.706346607226889,
+      "encoder_skill_auc": 0.93125
+    },
+    {
+      "seed": 3,
+      "fold": 2,
+      "n_test": 396,
+      "acc": 0.6641414141414141,
+      "macro_f1": 0.6491475212902532,
+      "skill_auc": 0.9122023809523809,
+      "encoder_acc": 0.6843434343434344,
+      "encoder_macro_f1": 0.6808867324686371,
+      "encoder_skill_auc": 0.8780313051146384
+    },
+    {
+      "seed": 3,
+      "fold": 3,
+      "n_test": 396,
+      "acc": 0.5984848484848485,
+      "macro_f1": 0.5871326041195347,
+      "skill_auc": 0.7333847736625515,
+      "encoder_acc": 0.6085858585858586,
+      "encoder_macro_f1": 0.5957648847588738,
+      "encoder_skill_auc": 0.6875771604938271
+    },
+    {
+      "seed": 3,
+      "fold": 4,
+      "n_test": 396,
+      "acc": 0.6792929292929293,
+      "macro_f1": 0.6703275275005764,
+      "skill_auc": 0.986625514403292,
+      "encoder_acc": 0.696969696969697,
+      "encoder_macro_f1": 0.6951358568109546,
+      "encoder_skill_auc": 0.9898662551440329
+    },
+    {
+      "seed": 4,
+      "fold": 0,
+      "n_test": 396,
+      "acc": 0.6464646464646465,
+      "macro_f1": 0.6333166620879046,
+      "skill_auc": 0.852417695473251,
+      "encoder_acc": 0.7424242424242424,
+      "encoder_macro_f1": 0.7377173176222391,
+      "encoder_skill_auc": 0.8861368312757202
+    },
+    {
+      "seed": 4,
+      "fold": 1,
+      "n_test": 396,
+      "acc": 0.6717171717171717,
+      "macro_f1": 0.6549229268054311,
+      "skill_auc": 0.8660751028806584,
+      "encoder_acc": 0.696969696969697,
+      "encoder_macro_f1": 0.691662227673643,
+      "encoder_skill_auc": 0.8738425925925927
+    },
+    {
+      "seed": 4,
+      "fold": 2,
+      "n_test": 396,
+      "acc": 0.7171717171717171,
+      "macro_f1": 0.7073738270004842,
+      "skill_auc": 0.8868827160493827,
+      "encoder_acc": 0.7070707070707071,
+      "encoder_macro_f1": 0.701006227301582,
+      "encoder_skill_auc": 0.8966820987654321
+    },
+    {
+      "seed": 4,
+      "fold": 3,
+      "n_test": 396,
+      "acc": 0.6262626262626263,
+      "macro_f1": 0.6239197997937403,
+      "skill_auc": 0.9602623456790125,
+      "encoder_acc": 0.6666666666666666,
+      "encoder_macro_f1": 0.6701737055860377,
+      "encoder_skill_auc": 0.886794532627866
+    },
+    {
+      "seed": 4,
+      "fold": 4,
+      "n_test": 396,
+      "acc": 0.6666666666666666,
+      "macro_f1": 0.6627321056975327,
+      "skill_auc": 0.8709619341563787,
+      "encoder_acc": 0.6944444444444444,
+      "encoder_macro_f1": 0.6884990595680512,
+      "encoder_skill_auc": 0.8820216049382716
+    }
+  ],
+  "court": {
+    "ball": {
+      "n": 175,
+      "uniform_guess_12": 0.0833,
+      "most_frequent_stroke": {
+        "stroke": "foreflat",
+        "acc": 0.1543,
+        "note": "chosen with the test labels, so an upper bound for a constant guess"
+      },
+      "rf_ensemble": {
+        "acc": 0.7714,
+        "acc_ci95": [
+          0.7143,
+          0.8343
+        ],
+        "macro_f1": 0.7572,
+        "per_model_mean_sd": [
+          0.7931,
+          0.0204
+        ],
+        "per_class_recall": {
+          "backhand": 1.0,
+          "backhand2h": 1.0,
+          "bslice": 0.389,
+          "bvolley": 0.857,
+          "foreflat": 0.926,
+          "foreopen": 0.4,
+          "fslice": 0.632,
+          "fvolley": 1.0,
+          "serflat": 0.45
+        }
+      },
+      "encoder_ensemble": {
+        "acc": 0.7429,
+        "acc_ci95": [
+          0.68,
+          0.8057
+        ],
+        "macro_f1": 0.7527
+      },
+      "paired": {
+        "encoder_only_right": 15,
+        "rf_only_right": 20,
+        "p_exact": 0.49956
+      }
+    },
+    "shadow": {
+      "n": 91,
+      "uniform_guess_12": 0.0833,
+      "most_frequent_stroke": {
+        "stroke": "foreflat",
+        "acc": 0.1648,
+        "note": "chosen with the test labels, so an upper bound for a constant guess"
+      },
+      "rf_ensemble": {
+        "acc": 0.7692,
+        "acc_ci95": [
+          0.6813,
+          0.8571
+        ],
+        "macro_f1": 0.7489,
+        "per_model_mean_sd": [
+          0.7714,
+          0.0143
+        ],
+        "per_class_recall": {
+          "backhand": 1.0,
+          "backhand2h": 1.0,
+          "bslice": 0.545,
+          "bvolley": 1.0,
+          "foreflat": 0.867,
+          "foreopen": 0.6,
+          "fslice": 0.222,
+          "fvolley": 1.0,
+          "serflat": 0.5
+        }
+      },
+      "encoder_ensemble": {
+        "acc": 0.8022,
+        "acc_ci95": [
+          0.7143,
+          0.8901
+        ],
+        "macro_f1": 0.785
+      },
+      "paired": {
+        "encoder_only_right": 16,
+        "rf_only_right": 13,
+        "p_exact": 0.711071
+      }
+    },
+    "fault": {
+      "n": 100,
+      "uniform_guess_12": 0.0833,
+      "most_frequent_stroke": {
+        "stroke": "foreflat",
+        "acc": 0.36,
+        "note": "chosen with the test labels, so an upper bound for a constant guess"
+      },
+      "rf_ensemble": {
+        "acc": 0.32,
+        "acc_ci95": [
+          0.23,
+          0.41
+        ],
+        "macro_f1": 0.394,
+        "per_model_mean_sd": [
+          0.326,
+          0.0152
+        ],
+        "per_class_recall": {
+          "backhand2h": 0.676,
+          "foreflat": 0.25,
+          "serflat": 0.0
+        }
+      },
+      "encoder_ensemble": {
+        "acc": 0.24,
+        "acc_ci95": [
+          0.16,
+          0.33
+        ],
+        "macro_f1": 0.2759
+      },
+      "paired": {
+        "encoder_only_right": 5,
+        "rf_only_right": 13,
+        "p_exact": 0.096252
+      }
+    }
+  },
+  "court_rf_per_model": {
+    "0": {
+      "ball": 0.7943,
+      "shadow": 0.7582,
+      "fault": 0.32
+    },
+    "1": {
+      "ball": 0.8229,
+      "shadow": 0.7802,
+      "fault": 0.31
+    },
+    "2": {
+      "ball": 0.7771,
+      "shadow": 0.7692,
+      "fault": 0.33
+    },
+    "3": {
+      "ball": 0.8,
+      "shadow": 0.7582,
+      "fault": 0.35
+    },
+    "4": {
+      "ball": 0.7714,
+      "shadow": 0.7912,
+      "fault": 0.32
+    }
+  },
+  "style_auroc": {
+    "rf": {
+      "pro_ball_vs_faults": 0.9322,
+      "pro_vs_semipro_ball": 0.7695
+    },
+    "encoder": {
+      "pro_ball_vs_faults": 0.9774,
+      "pro_vs_semipro_ball": 0.8261
+    }
+  },
+  "minutes_last_call": 0.2
+}

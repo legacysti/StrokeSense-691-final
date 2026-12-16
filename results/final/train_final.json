@@ -1,0 +1,68 @@
+{
+  "lock": "2026-12-01T10:09:27-10:00",
+  "input": "hip",
+  "config": {
+    "width": 128,
+    "depth": 4,
+    "kernel": 5,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "skill_weight": 0.5,
+    "noise_std": 0.02,
+    "epochs": 80,
+    "patience": 12,
+    "batch_size": 64,
+    "aug_p": 0.5,
+    "aug_tilt_deg": 5,
+    "aug_aspect_lo": 0.7,
+    "aug_aspect_hi": 1.4,
+    "aug_pad_min_frac": 0.55
+  },
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "models": [
+    {
+      "seed": 0,
+      "file": "encoder_s0.pt",
+      "md5": "a4276cbbdb10805bdc1927f989ccebd1",
+      "val_macro_f1": 0.6927,
+      "epochs": 22,
+      "n_fit_players": 44
+    },
+    {
+      "seed": 1,
+      "file": "encoder_s1.pt",
+      "md5": "4816216d973e9dd3ed973ab64875ac0a",
+      "val_macro_f1": 0.7407,
+      "epochs": 22,
+      "n_fit_players": 44
+    },
+    {
+      "seed": 2,
+      "file": "encoder_s2.pt",
+      "md5": "6222a3c47c28b00bb9b4c0db771ba6f4",
+      "val_macro_f1": 0.7018,
+      "epochs": 21,
+      "n_fit_players": 44
+    },
+    {
+      "seed": 3,
+      "file": "encoder_s3.pt",
+      "md5": "f806bea2694a122fa10397d3a078cfe0",
+      "val_macro_f1": 0.6845,
+      "epochs": 49,
+      "n_fit_players": 44
+    },
+    {
+      "seed": 4,
+      "file": "encoder_s4.pt",
+      "md5": "482448aeab8b23235b016e722867bf43",
+      "val_macro_f1": 0.7541,
+      "epochs": 22,
+      "n_fit_players": 44
+    }
+  ],
+  "minutes": 0.5,
+  "finished": "2026-12-01 10:15:23"
+}

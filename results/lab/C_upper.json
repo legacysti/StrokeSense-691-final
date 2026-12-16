@@ -1,0 +1,326 @@
+{
+  "name": "C_upper",
+  "spec": {
+    "input": "upper",
+    "aug": "aug_final.json"
+  },
+  "config": {
+    "width": 128,
+    "depth": 4,
+    "kernel": 5,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "skill_weight": 0.5,
+    "noise_std": 0.02,
+    "epochs": 80,
+    "patience": 12,
+    "batch_size": 64,
+    "aug_p": 0.5,
+    "aug_tilt_deg": 5,
+    "aug_aspect_lo": 0.7,
+    "aug_aspect_hi": 1.4,
+    "aug_pad_min_frac": 0.55
+  },
+  "seeds": 5,
+  "summary": {
+    "acc": {
+      "mean": 0.6736,
+      "sd_over_seeds": 0.0092,
+      "sd_over_folds": 0.0303
+    },
+    "macro_f1": {
+      "mean": 0.6668,
+      "sd_over_seeds": 0.0106,
+      "sd_over_folds": 0.0322
+    },
+    "skill_auc": {
+      "mean": 0.888,
+      "sd_over_seeds": 0.0116,
+      "sd_over_folds": 0.0589
+    }
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "fold": 0,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6792929292929293,
+      "macro_f1": 0.6667658077738347,
+      "skill_auc": 0.8433127572016461,
+      "epochs": 24,
+      "val_macro_f1": 0.6942085493425858
+    },
+    {
+      "seed": 0,
+      "fold": 1,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6515151515151515,
+      "macro_f1": 0.6457649768632143,
+      "skill_auc": 0.9645061728395061,
+      "epochs": 36,
+      "val_macro_f1": 0.6577942646228933
+    },
+    {
+      "seed": 0,
+      "fold": 2,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.7247474747474747,
+      "macro_f1": 0.7236413676386174,
+      "skill_auc": 0.9306069958847738,
+      "epochs": 17,
+      "val_macro_f1": 0.7008596566584879
+    },
+    {
+      "seed": 0,
+      "fold": 3,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6590909090909091,
+      "macro_f1": 0.6500090549613591,
+      "skill_auc": 0.8896053791887124,
+      "epochs": 65,
+      "val_macro_f1": 0.7191805144355431
+    },
+    {
+      "seed": 0,
+      "fold": 4,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6439393939393939,
+      "macro_f1": 0.6406444832961031,
+      "skill_auc": 0.8985339506172839,
+      "epochs": 23,
+      "val_macro_f1": 0.6810426694557518
+    },
+    {
+      "seed": 1,
+      "fold": 0,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6742424242424242,
+      "macro_f1": 0.6563366436099811,
+      "skill_auc": 0.8118055555555556,
+      "epochs": 29,
+      "val_macro_f1": 0.709188591286717
+    },
+    {
+      "seed": 1,
+      "fold": 1,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6414141414141414,
+      "macro_f1": 0.6296518041048041,
+      "skill_auc": 0.9261574074074075,
+      "epochs": 21,
+      "val_macro_f1": 0.6606977754836808
+    },
+    {
+      "seed": 1,
+      "fold": 2,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6717171717171717,
+      "macro_f1": 0.660260468726888,
+      "skill_auc": 0.9578648589065255,
+      "epochs": 23,
+      "val_macro_f1": 0.7388676963579591
+    },
+    {
+      "seed": 1,
+      "fold": 3,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6565656565656566,
+      "macro_f1": 0.6585164785714105,
+      "skill_auc": 0.7931327160493827,
+      "epochs": 44,
+      "val_macro_f1": 0.7340543069372641
+    },
+    {
+      "seed": 1,
+      "fold": 4,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6818181818181818,
+      "macro_f1": 0.6743843790431877,
+      "skill_auc": 0.9307355967078189,
+      "epochs": 21,
+      "val_macro_f1": 0.6517751917031172
+    },
+    {
+      "seed": 2,
+      "fold": 0,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.75,
+      "macro_f1": 0.7485794052873249,
+      "skill_auc": 0.9251028806584362,
+      "epochs": 58,
+      "val_macro_f1": 0.7160175709984288
+    },
+    {
+      "seed": 2,
+      "fold": 1,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.648989898989899,
+      "macro_f1": 0.6421407162846899,
+      "skill_auc": 0.8562334656084656,
+      "epochs": 40,
+      "val_macro_f1": 0.7270341894573593
+    },
+    {
+      "seed": 2,
+      "fold": 2,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.7121212121212122,
+      "macro_f1": 0.7108811641280203,
+      "skill_auc": 0.8865997942386831,
+      "epochs": 56,
+      "val_macro_f1": 0.7098628764073732
+    },
+    {
+      "seed": 2,
+      "fold": 3,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6616161616161617,
+      "macro_f1": 0.6538707810826926,
+      "skill_auc": 0.961085390946502,
+      "epochs": 40,
+      "val_macro_f1": 0.6945764939735238
+    },
+    {
+      "seed": 2,
+      "fold": 4,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6616161616161617,
+      "macro_f1": 0.6491101108969279,
+      "skill_auc": 0.8157664609053498,
+      "epochs": 20,
+      "val_macro_f1": 0.6228225171312729
+    },
+    {
+      "seed": 3,
+      "fold": 0,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.7272727272727273,
+      "macro_f1": 0.7225884114015256,
+      "skill_auc": 0.886934156378601,
+      "epochs": 60,
+      "val_macro_f1": 0.7741795760405078
+    },
+    {
+      "seed": 3,
+      "fold": 1,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6464646464646465,
+      "macro_f1": 0.6444228346477053,
+      "skill_auc": 0.9047325102880659,
+      "epochs": 29,
+      "val_macro_f1": 0.7152986651426652
+    },
+    {
+      "seed": 3,
+      "fold": 2,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6262626262626263,
+      "macro_f1": 0.6159649647406383,
+      "skill_auc": 0.8638668430335096,
+      "epochs": 29,
+      "val_macro_f1": 0.6782573685086734
+    },
+    {
+      "seed": 3,
+      "fold": 3,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6515151515151515,
+      "macro_f1": 0.6384074112001078,
+      "skill_auc": 0.7430555555555556,
+      "epochs": 24,
+      "val_macro_f1": 0.7164157270101009
+    },
+    {
+      "seed": 3,
+      "fold": 4,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6767676767676768,
+      "macro_f1": 0.6679419445507362,
+      "skill_auc": 0.9677726337448559,
+      "epochs": 41,
+      "val_macro_f1": 0.7191656525640617
+    },
+    {
+      "seed": 4,
+      "fold": 0,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.7095959595959596,
+      "macro_f1": 0.6996554435826868,
+      "skill_auc": 0.9061471193415638,
+      "epochs": 30,
+      "val_macro_f1": 0.6872101466611086
+    },
+    {
+      "seed": 4,
+      "fold": 1,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6565656565656566,
+      "macro_f1": 0.6497850980210199,
+      "skill_auc": 0.808667695473251,
+      "epochs": 22,
+      "val_macro_f1": 0.734418348865712
+    },
+    {
+      "seed": 4,
+      "fold": 2,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6691919191919192,
+      "macro_f1": 0.6666905474182424,
+      "skill_auc": 0.9243055555555556,
+      "epochs": 38,
+      "val_macro_f1": 0.7319724393846195
+    },
+    {
+      "seed": 4,
+      "fold": 3,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6691919191919192,
+      "macro_f1": 0.6655217961701096,
+      "skill_auc": 0.9240244708994709,
+      "epochs": 39,
+      "val_macro_f1": 0.7332828759843597
+    },
+    {
+      "seed": 4,
+      "fold": 4,
+      "n_test": 396,
+      "n_train_players": 35,
+      "acc": 0.6893939393939394,
+      "macro_f1": 0.6880244754848043,
+      "skill_auc": 0.8795267489711933,
+      "epochs": 27,
+      "val_macro_f1": 0.7091567301128224
+    }
+  ],
+  "minutes": 2.6,
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "python": "3.12.16",
+  "smoke": false,
+  "finished": "2026-12-01 09:35:14"
+}

@@ -1,0 +1,172 @@
+{
+  "lock": "2026-12-01T10:09:27-10:00",
+  "recipe": {
+    "epochs": 15,
+    "lr": 0.0001,
+    "weight_decay": 0.001,
+    "batch_size": 32,
+    "label_smoothing": 0.05,
+    "thetis_replay": "equal-size random THETIS draw per epoch",
+    "layers": "all",
+    "early_stopping": null
+  },
+  "bar": "ball gain >= 0.05 averaged over both directions AND > 0 in both",
+  "directions": {
+    "P1->P2": {
+      "ball": {
+        "n": 88,
+        "zero_shot": 0.6136,
+        "finetuned": 0.7045,
+        "gain": 0.0909,
+        "only_zero_shot_right": 0,
+        "only_finetuned_right": 8,
+        "p_exact": 0.0078
+      },
+      "shadow": {
+        "n": 45,
+        "zero_shot": 0.7556,
+        "finetuned": 0.7778,
+        "gain": 0.0222,
+        "only_zero_shot_right": 2,
+        "only_finetuned_right": 3,
+        "p_exact": 1.0
+      },
+      "fault": {
+        "n": 47,
+        "zero_shot": 0.2766,
+        "finetuned": 0.3191,
+        "gain": 0.0426,
+        "only_zero_shot_right": 0,
+        "only_finetuned_right": 2,
+        "p_exact": 0.5
+      },
+      "ball_per_stroke": {
+        "backhand": {
+          "zero_shot": 1.0,
+          "finetuned": 1.0,
+          "n": 10
+        },
+        "backhand2h": {
+          "zero_shot": 1.0,
+          "finetuned": 1.0,
+          "n": 10
+        },
+        "bslice": {
+          "zero_shot": 0.125,
+          "finetuned": 0.125,
+          "n": 8
+        },
+        "bvolley": {
+          "zero_shot": 0.364,
+          "finetuned": 0.727,
+          "n": 11
+        },
+        "foreflat": {
+          "zero_shot": 0.455,
+          "finetuned": 0.727,
+          "n": 11
+        },
+        "foreopen": {
+          "zero_shot": 1.0,
+          "finetuned": 1.0,
+          "n": 10
+        },
+        "fslice": {
+          "zero_shot": 0.667,
+          "finetuned": 0.667,
+          "n": 9
+        },
+        "fvolley": {
+          "zero_shot": 0.889,
+          "finetuned": 1.0,
+          "n": 9
+        },
+        "serflat": {
+          "zero_shot": 0.0,
+          "finetuned": 0.0,
+          "n": 10
+        }
+      },
+      "n_train_clips": 133,
+      "thetis_acc_after (descriptive; THETIS was the final models' training data)": 0.948
+    },
+    "P2->P1": {
+      "ball": {
+        "n": 87,
+        "zero_shot": 0.8736,
+        "finetuned": 0.931,
+        "gain": 0.0575,
+        "only_zero_shot_right": 0,
+        "only_finetuned_right": 5,
+        "p_exact": 0.0625
+      },
+      "shadow": {
+        "n": 46,
+        "zero_shot": 0.8478,
+        "finetuned": 0.8696,
+        "gain": 0.0217,
+        "only_zero_shot_right": 1,
+        "only_finetuned_right": 2,
+        "p_exact": 1.0
+      },
+      "fault": {
+        "n": 53,
+        "zero_shot": 0.2075,
+        "finetuned": 0.2075,
+        "gain": 0.0,
+        "only_zero_shot_right": 1,
+        "only_finetuned_right": 1,
+        "p_exact": 1.0
+      },
+      "ball_per_stroke": {
+        "backhand": {
+          "zero_shot": 1.0,
+          "finetuned": 1.0,
+          "n": 10
+        },
+        "backhand2h": {
+          "zero_shot": 1.0,
+          "finetuned": 1.0,
+          "n": 11
+        },
+        "bslice": {
+          "zero_shot": 0.7,
+          "finetuned": 1.0,
+          "n": 10
+        },
+        "bvolley": {
+          "zero_shot": 1.0,
+          "finetuned": 1.0,
+          "n": 10
+        },
+        "foreflat": {
+          "zero_shot": 0.812,
+          "finetuned": 0.938,
+          "n": 16
+        },
+        "fslice": {
+          "zero_shot": 1.0,
+          "finetuned": 1.0,
+          "n": 10
+        },
+        "fvolley": {
+          "zero_shot": 0.6,
+          "finetuned": 0.6,
+          "n": 10
+        },
+        "serflat": {
+          "zero_shot": 0.9,
+          "finetuned": 0.9,
+          "n": 10
+        }
+      },
+      "n_train_clips": 133,
+      "thetis_acc_after (descriptive; THETIS was the final models' training data)": 0.947
+    }
+  },
+  "thetis_acc_before": 0.953,
+  "ball_gain_mean": 0.0742,
+  "passes": true,
+  "verdict": "fine-tuning on one player helps the other (same camera and court)",
+  "minutes": 0.2
+}

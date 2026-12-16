@@ -1,0 +1,643 @@
+{
+  "lock": "2026-12-01T10:09:27-10:00",
+  "models": [
+    "a4276cbbdb10805bdc1927f989ccebd1",
+    "4816216d973e9dd3ed973ab64875ac0a",
+    "6222a3c47c28b00bb9b4c0db771ba6f4",
+    "f806bea2694a122fa10397d3a078cfe0",
+    "482448aeab8b23235b016e722867bf43"
+  ],
+  "device": "cuda",
+  "by_condition": {
+    "ball": {
+      "n": 175,
+      "acc": 0.7429,
+      "acc_ci95": [
+        0.68,
+        0.8057
+      ],
+      "correct": 130,
+      "macro_f1": 0.7527,
+      "per_class_recall": {
+        "backhand": 1.0,
+        "backhand2h": 1.0,
+        "bslice": 0.444,
+        "bvolley": 0.667,
+        "foreflat": 0.667,
+        "foreopen": 1.0,
+        "fslice": 0.842,
+        "fvolley": 0.737,
+        "serflat": 0.45
+      },
+      "confusion": {
+        "backhand": {
+          "backhand": 20,
+          "backhand2h": 0,
+          "bslice": 9,
+          "bvolley": 1,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 1,
+          "serflat": 0
+        },
+        "backhand2h": {
+          "backhand": 0,
+          "backhand2h": 21,
+          "bslice": 1,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 0
+        },
+        "bslice": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 8,
+          "bvolley": 3,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 0
+        },
+        "bvolley": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 14,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 0
+        },
+        "foreflat": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 18,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 0
+        },
+        "foreopen": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 3,
+          "foreflat": 9,
+          "foreopen": 10,
+          "fslice": 3,
+          "fvolley": 0,
+          "serflat": 0
+        },
+        "fslice": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 16,
+          "fvolley": 4,
+          "serflat": 0
+        },
+        "fvolley": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 14,
+          "serflat": 0
+        },
+        "serflat": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 9
+        },
+        "serkick": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 1
+        },
+        "serslice": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 10
+        }
+      }
+    },
+    "fault": {
+      "n": 100,
+      "acc": 0.24,
+      "acc_ci95": [
+        0.16,
+        0.33
+      ],
+      "correct": 24,
+      "macro_f1": 0.2759,
+      "per_class_recall": {
+        "backhand2h": 0.706,
+        "foreflat": 0.0,
+        "serflat": 0.0
+      },
+      "confusion": {
+        "backhand": {
+          "backhand2h": 1,
+          "foreflat": 8,
+          "serflat": 13
+        },
+        "backhand2h": {
+          "backhand2h": 24,
+          "foreflat": 0,
+          "serflat": 0
+        },
+        "bvolley": {
+          "backhand2h": 6,
+          "foreflat": 0,
+          "serflat": 0
+        },
+        "foreopen": {
+          "backhand2h": 3,
+          "foreflat": 26,
+          "serflat": 0
+        },
+        "fslice": {
+          "backhand2h": 0,
+          "foreflat": 1,
+          "serflat": 0
+        },
+        "fvolley": {
+          "backhand2h": 0,
+          "foreflat": 1,
+          "serflat": 0
+        },
+        "serkick": {
+          "backhand2h": 0,
+          "foreflat": 0,
+          "serflat": 5
+        },
+        "serslice": {
+          "backhand2h": 0,
+          "foreflat": 0,
+          "serflat": 12
+        }
+      }
+    },
+    "shadow": {
+      "n": 91,
+      "acc": 0.8022,
+      "acc_ci95": [
+        0.7143,
+        0.8901
+      ],
+      "correct": 73,
+      "macro_f1": 0.785,
+      "per_class_recall": {
+        "backhand": 1.0,
+        "backhand2h": 1.0,
+        "bslice": 0.545,
+        "bvolley": 0.7,
+        "foreflat": 1.0,
+        "foreopen": 1.0,
+        "fslice": 1.0,
+        "fvolley": 0.182,
+        "serflat": 0.9
+      },
+      "confusion": {
+        "backhand": {
+          "backhand": 10,
+          "backhand2h": 0,
+          "bslice": 3,
+          "bvolley": 1,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 4,
+          "serflat": 0
+        },
+        "backhand2h": {
+          "backhand": 0,
+          "backhand2h": 10,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 0
+        },
+        "bslice": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 6,
+          "bvolley": 1,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 0
+        },
+        "bvolley": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 2,
+          "bvolley": 7,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 0
+        },
+        "foreflat": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 15,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 0
+        },
+        "foreopen": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 1,
+          "foreflat": 0,
+          "foreopen": 5,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 0
+        },
+        "fslice": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 9,
+          "fvolley": 5,
+          "serflat": 0
+        },
+        "fvolley": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 2,
+          "serflat": 0
+        },
+        "serflat": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 9
+        },
+        "serkick": {
+          "backhand": 0,
+          "backhand2h": 0,
+          "bslice": 0,
+          "bvolley": 0,
+          "foreflat": 0,
+          "foreopen": 0,
+          "fslice": 0,
+          "fvolley": 0,
+          "serflat": 1
+        }
+      }
+    }
+  },
+  "normal_as_filmed": {
+    "n": 266,
+    "acc": 0.7632,
+    "acc_ci95": [
+      0.7105,
+      0.812
+    ],
+    "correct": 203,
+    "macro_f1": 0.7668,
+    "per_class_recall": {
+      "backhand": 1.0,
+      "backhand2h": 1.0,
+      "bslice": 0.483,
+      "bvolley": 0.677,
+      "foreflat": 0.786,
+      "foreopen": 1.0,
+      "fslice": 0.893,
+      "fvolley": 0.533,
+      "serflat": 0.6
+    },
+    "confusion": {
+      "backhand": {
+        "backhand": 30,
+        "backhand2h": 0,
+        "bslice": 12,
+        "bvolley": 2,
+        "foreflat": 0,
+        "foreopen": 0,
+        "fslice": 0,
+        "fvolley": 5,
+        "serflat": 0
+      },
+      "backhand2h": {
+        "backhand": 0,
+        "backhand2h": 31,
+        "bslice": 1,
+        "bvolley": 0,
+        "foreflat": 0,
+        "foreopen": 0,
+        "fslice": 0,
+        "fvolley": 0,
+        "serflat": 0
+      },
+      "bslice": {
+        "backhand": 0,
+        "backhand2h": 0,
+        "bslice": 14,
+        "bvolley": 4,
+        "foreflat": 0,
+        "foreopen": 0,
+        "fslice": 0,
+        "fvolley": 0,
+        "serflat": 0
+      },
+      "bvolley": {
+        "backhand": 0,
+        "backhand2h": 0,
+        "bslice": 2,
+        "bvolley": 21,
+        "foreflat": 0,
+        "foreopen": 0,
+        "fslice": 0,
+        "fvolley": 0,
+        "serflat": 0
+      },
+      "foreflat": {
+        "backhand": 0,
+        "backhand2h": 0,
+        "bslice": 0,
+        "bvolley": 0,
+        "foreflat": 33,
+        "foreopen": 0,
+        "fslice": 0,
+        "fvolley": 0,
+        "serflat": 0
+      },
+      "foreopen": {
+        "backhand": 0,
+        "backhand2h": 0,
+        "bslice": 0,
+        "bvolley": 4,
+        "foreflat": 9,
+        "foreopen": 15,
+        "fslice": 3,
+        "fvolley": 0,
+        "serflat": 0
+      },
+      "fslice": {
+        "backhand": 0,
+        "backhand2h": 0,
+        "bslice": 0,
+        "bvolley": 0,
+        "foreflat": 0,
+        "foreopen": 0,
+        "fslice": 25,
+        "fvolley": 9,
+        "serflat": 0
+      },
+      "fvolley": {
+        "backhand": 0,
+        "backhand2h": 0,
+        "bslice": 0,
+        "bvolley": 0,
+        "foreflat": 0,
+        "foreopen": 0,
+        "fslice": 0,
+        "fvolley": 16,
+        "serflat": 0
+      },
+      "serflat": {
+        "backhand": 0,
+        "backhand2h": 0,
+        "bslice": 0,
+        "bvolley": 0,
+        "foreflat": 0,
+        "foreopen": 0,
+        "fslice": 0,
+        "fvolley": 0,
+        "serflat": 18
+      },
+      "serkick": {
+        "backhand": 0,
+        "backhand2h": 0,
+        "bslice": 0,
+        "bvolley": 0,
+        "foreflat": 0,
+        "foreopen": 0,
+        "fslice": 0,
+        "fvolley": 0,
+        "serflat": 2
+      },
+      "serslice": {
+        "backhand": 0,
+        "backhand2h": 0,
+        "bslice": 0,
+        "bvolley": 0,
+        "foreflat": 0,
+        "foreopen": 0,
+        "fslice": 0,
+        "fvolley": 0,
+        "serflat": 10
+      }
+    }
+  },
+  "family_errors_serve_vs_other": 0,
+  "per_model_accuracy": [
+    {
+      "ball": 0.7486,
+      "shadow": 0.7692,
+      "fault": 0.17
+    },
+    {
+      "ball": 0.72,
+      "shadow": 0.7473,
+      "fault": 0.14
+    },
+    {
+      "ball": 0.6114,
+      "shadow": 0.7692,
+      "fault": 0.28
+    },
+    {
+      "ball": 0.7486,
+      "shadow": 0.8352,
+      "fault": 0.28
+    },
+    {
+      "ball": 0.6971,
+      "shadow": 0.7473,
+      "fault": 0.22
+    }
+  ],
+  "calibration_and_uncertain_flag": {
+    "cutoff": 0.5225,
+    "ball": {
+      "n": 175,
+      "ece": 0.0608,
+      "mean_top1": 0.7265,
+      "share_flagged": 0.2114,
+      "acc_flagged": 0.4865,
+      "acc_unflagged": 0.8116,
+      "share_of_errors_flagged": 0.4222,
+      "error_detection_auroc": 0.7768
+    },
+    "shadow": {
+      "n": 91,
+      "ece": 0.0873,
+      "mean_top1": 0.7608,
+      "share_flagged": 0.1209,
+      "acc_flagged": 0.2727,
+      "acc_unflagged": 0.875,
+      "share_of_errors_flagged": 0.4444,
+      "error_detection_auroc": 0.8645
+    },
+    "normal": {
+      "n": 266,
+      "ece": 0.0612,
+      "mean_top1": 0.7382,
+      "share_flagged": 0.1805,
+      "acc_flagged": 0.4375,
+      "acc_unflagged": 0.8349,
+      "share_of_errors_flagged": 0.4286,
+      "error_detection_auroc": 0.8079
+    },
+    "fault": {
+      "n": 100,
+      "ece": 0.3222,
+      "mean_top1": 0.5518,
+      "share_flagged": 0.48,
+      "acc_flagged": 0.1667,
+      "acc_unflagged": 0.3077,
+      "share_of_errors_flagged": 0.5263,
+      "error_detection_auroc": 0.659
+    }
+  },
+  "unfamiliar_input_faults_vs_normal_ball": {
+    "auroc": 0.7506,
+    "bar": 0.7,
+    "passes": true,
+    "tier": "B, flagged: faults partly informed"
+  },
+  "backhand_sink": {
+    "faults_predicted_backhand": 0.22,
+    "normal_non_backhand_predicted_backhand": 0.0714
+  },
+  "style_descriptive": {
+    "by_level_condition": [
+      {
+        "level": "pro",
+        "condition": "ball",
+        "mean": 0.6990000009536743,
+        "std": 0.2460000067949295,
+        "count": 87
+      },
+      {
+        "level": "pro",
+        "condition": "fault",
+        "mean": 0.11299999803304672,
+        "std": 0.1420000046491623,
+        "count": 53
+      },
+      {
+        "level": "pro",
+        "condition": "shadow",
+        "mean": 0.7289999723434448,
+        "std": 0.24799999594688416,
+        "count": 46
+      },
+      {
+        "level": "semipro",
+        "condition": "ball",
+        "mean": 0.3199999928474426,
+        "std": 0.3009999990463257,
+        "count": 88
+      },
+      {
+        "level": "semipro",
+        "condition": "fault",
+        "mean": 0.07100000232458115,
+        "std": 0.1120000034570694,
+        "count": 47
+      },
+      {
+        "level": "semipro",
+        "condition": "shadow",
+        "mean": 0.34599998593330383,
+        "std": 0.3059999942779541,
+        "count": 45
+      }
+    ],
+    "auroc_pro_ball_vs_faults": 0.9774,
+    "auroc_pro_vs_semipro_ball": 0.8261
+  },
+  "locked_record_v2_for_comparison": {
+    "ball": {
+      "acc": 0.8171,
+      "acc_ci95": [
+        0.76,
+        0.8686
+      ]
+    },
+    "fault": {
+      "acc": 0.25,
+      "acc_ci95": [
+        0.17,
+        0.34
+      ]
+    },
+    "shadow": {
+      "acc": 0.8352,
+      "acc_ci95": [
+        0.7582,
+        0.9121
+      ]
+    }
+  }
+}

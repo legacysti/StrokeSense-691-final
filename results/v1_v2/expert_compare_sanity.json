@@ -1,0 +1,28 @@
+{
+  "prereg": "specs/prereg_expert_compare.md (locked 2026-11-29 12:12 HST)",
+  "estimator": "rtmpose",
+  "reference": "THETIS experts (p32-p55), same stroke",
+  "sanity_thetis_loso": {
+    "backhand2h": {
+      "n_expert": 72,
+      "n_beginner": 93,
+      "median_dev_expert": 1.054,
+      "median_dev_beginner": 1.287,
+      "auc_beginner_more_deviant": 0.743
+    },
+    "foreflat": {
+      "n_expert": 72,
+      "n_beginner": 93,
+      "median_dev_expert": 1.054,
+      "median_dev_beginner": 1.155,
+      "auc_beginner_more_deviant": 0.625
+    },
+    "serflat": {
+      "n_expert": 72,
+      "n_beginner": 93,
+      "median_dev_expert": 1.063,
+      "median_dev_beginner": 1.315,
+      "auc_beginner_more_deviant": 0.729
+    }
+  }
+}

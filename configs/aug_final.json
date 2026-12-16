@@ -1,0 +1,8 @@
+{
+  "_note": "PRD 12.3, from mo's questionnaire (2026-12-01 02:05). Applied to THETIS training clips only. Tilt +-5 deg (v2: +-12), horizontal aspect x0.7-1.4 (covers the 45 deg diagonal and the low-camera proxy), untrimmed padding: swing fills 55-100% of the window (~ up to 1 s per side on a 2.5 s court clip). No frame-rate augmentation: THETIS is 18 fps, already below the 30 fps it would simulate.",
+  "aug_p": 0.5,
+  "aug_tilt_deg": 5,
+  "aug_aspect_lo": 0.7,
+  "aug_aspect_hi": 1.4,
+  "aug_pad_min_frac": 0.55
+}

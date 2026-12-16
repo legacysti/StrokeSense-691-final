@@ -1,0 +1,114 @@
+{
+  "locked_at": "2026-12-01T10:09:27-10:00",
+  "decisions": {
+    "model": {
+      "lab_config": "A_hip",
+      "input": "hip",
+      "augmentation": {
+        "aug_p": 0.5,
+        "aug_tilt_deg": 5,
+        "aug_aspect_lo": 0.7,
+        "aug_aspect_hi": 1.4,
+        "aug_pad_min_frac": 0.55
+      },
+      "encoder": "strokesense EncoderConfig defaults + the augmentation above",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "final_training": "all 1,980 THETIS clips; for seed s, 20% of players held out for early stopping (strokesense val_split, seed s)"
+    },
+    "ensemble": "mean of the 5 final models' raw softmax; no temperature (declared deviation, PRD 1f)",
+    "uncertain_cutoff": {
+      "value": 0.5225,
+      "rule": "ensemble top-1 probability <= value -> 'uncertain'",
+      "pre_registered_calibrated_version_reported_beside_it": 0.4046
+    },
+    "heatmap_gate": "heatmap localisation SKIPPED: use the targeted coach measures",
+    "stress_test": {
+      "design": "configs/stress_final.json",
+      "families": [
+        "side_angle",
+        "low_camera",
+        "tilt",
+        "untrimmed",
+        "far_camera",
+        "frame_rate",
+        "behind"
+      ],
+      "target_descriptive": "accuracy at every in-use level within 5 points of the as-filmed accuracy (Tier A, not a pass/fail bar)"
+    },
+    "unfamiliar_input": {
+      "score": "1 - ensemble top-1 probability",
+      "bars": {
+        "acted_faults_vs_normal_ball_auroc": 0.7,
+        "each_stress_family_at_its_beyond_level_vs_as_filmed_auroc": 0.7
+      },
+      "also_reported": "share of acted faults predicted 'backhand' (the backhand sink)",
+      "tier": "B, flagged: faults partly informed"
+    },
+    "court_eval": "one pass over the 366 analysed clips: ball / shadow / fault, bootstrap 95% CIs (2,000 resamples, seed 0), per stroke; court ECE and whether 'uncertain' catches errors",
+    "coaching": "mo's thresholds unchanged (turn: 90 deg side-on, 110 deg back showing; serve: elbow < 145 deg too bent, arm >= 45 deg from vertical too sideways); contact from data/contact_clean.csv",
+    "expert_comparison": "one run of the locked method with data/contact_clean.csv (Tier A: the 4th run, not confirmatory)",
+    "tiers": {
+      "A (seen before, reported as a clean re-run)": [
+        "court accuracy",
+        "stress test",
+        "coaching",
+        "expert comparison"
+      ],
+      "B (new, bars above)": [
+        "unfamiliar input",
+        "court calibration / uncertain flag"
+      ]
+    }
+  },
+  "files": {
+    "configs/aug_final.json": "fd0e22501f55858087a9c549b366361c",
+    "configs/lab_configs.json": "6bf09f777b58b685c029c41244f6a87c",
+    "configs/stress_final.json": "e7671764c1328abd9624ad706b369a99",
+    "data/contact_clean.csv": "23c4c0865e65f9c9be116cb857f6892e",
+    "results/lab/A_hip.json": "c5e630159941fe3f3df3cd3131adfb93",
+    "results/lab/A_hip_noaug.json": "caa9b74fe247c97ebad88d1dd7bc2b15",
+    "results/lab/B_shoulder.json": "d2cd563e4080c920bf33708c4e7c402c",
+    "results/lab/C_upper.json": "3398ef165ccbd6e839b54dcdc144873c",
+    "results/lab/LC_25.json": "7a033fe9871bcacc1517f9830737948e",
+    "results/lab/LC_50.json": "818d87fd61ecd05426b6a6e20e4d5a12",
+    "results/lab/LC_75.json": "57306a3a13bdbf2db02156d27f9f6a05",
+    "results/lab/ablation_decision.json": "7116876a9dcc046b9cdee883173f467a",
+    "results/lab/calibration.json": "a2b56ce9bbba9bc377b0c2c1db475698",
+    "results/lab/ig_sanity.json": "400234825375ea1dd781ee1e7aa23958",
+    "results/lab/learning_curve.json": "70fa09814bd7fdaebf207cfb05e1cdfd",
+    "results/lab/style_variance.json": "ed0722396f678454ffacb7945a6ff9a2",
+    "scripts/build_contact_clean.py": "388e9dee6f302678f7a09877a31a7826",
+    "scripts/contact_gold_check.py": "f094f06aa01dd8a2e33c7c2e0c6856be",
+    "scripts/lab_calib_style.py": "9767c67a792931f5f2d07024df990cbe",
+    "scripts/lab_decide.py": "3b303d2af78cb2560e073ad7810f5dac",
+    "scripts/lab_ig_sanity.py": "e200f603fdcb85662c5c64b48dd10a6c",
+    "scripts/lab_runs.py": "f912f376d8dc3aae8092ed4afb09a37d",
+    "scripts/label_contact.py": "96677dffd408271dcf9a6f92078cb84a",
+    "scripts/lock_stage2.py": "698616243acc663e0b101f90ea9ab61c",
+    "scripts/train_final.py": "8e23f99e8af797d85f9f6c2a0bb3cce6",
+    "src/finalrun/__init__.py": "30369632c93a8a2c69e16e7b733c6445",
+    "src/finalrun/calib.py": "af574d17ae28e223246aebe16e9db640",
+    "src/finalrun/contact_label.py": "3de984665f75cf52c9dfe2b2be2b8c16",
+    "src/finalrun/ig.py": "c8c71f285658e022c004e3c6163522d8",
+    "src/finalrun/lab.py": "31df317f751d80fa47e2e2727422e254",
+    "src/finalrun/paths.py": "e7881adbabaf877b35730923da9becae"
+  },
+  "relayout": {
+    "date": "2026-12-08",
+    "what": "Files moved only: the contents of final_run/ now sit at the repository root, and the earlier v1/v2 record moved into results/v1_v2/, figures/v1_v2/ and scripts/v1_v2/. 'locked_at', 'decisions' and 'files' above are unchanged; every key in 'files' is relative to the folder that holds LOCK.json, so each still names the same file.",
+    "files_still_matching_lock": 30,
+    "files_changed_after_lock": {
+      "src/finalrun/paths.py": {
+        "locked_md5": "e7881adbabaf877b35730923da9becae",
+        "new_md5": "b0f5114000aa6e127de80af9d5286d14",
+        "change": "path lines only: ROOT = RUN (was RUN.parent) and OLD_CONTACT_V2 now in results/v1_v2/; docstring updated. No decision, setting or data changed."
+      }
+    }
+  }
+}

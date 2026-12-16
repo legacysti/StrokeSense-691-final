@@ -1,0 +1,14 @@
+{
+  "_note": "PRD 12.2, from mo's questionnaire (2026-12-01 02:05). Simulated on the keypoints of the court clips as filmed (ball + shadow, 266). in_use = inside what mo reports; beyond = one step further. Behind = report only.",
+  "clips": "court ball + shadow (status good)",
+  "families": {
+    "side_angle": {"op": "hsquash", "in_use": [0.924, 0.707], "beyond": [0.5], "label": "22.5 deg, 45 deg / 60 deg (x cos angle)"},
+    "low_camera": {"op": "vsquash", "in_use": [0.85, 0.7], "beyond": [0.55], "label": "crude proxy for a low camera"},
+    "tilt": {"op": "rotate_deg", "in_use": [2.5, 5], "beyond": [10]},
+    "untrimmed": {"op": "pad_seconds_per_side", "in_use": [0.5, 1.0], "beyond": [2.0]},
+    "far_camera": {"op": "jitter_torso_sd", "in_use": [0.02, 0.04], "beyond": [0.08], "seed": 0},
+    "frame_rate": {"op": "target_fps", "in_use": [30], "beyond": [15]},
+    "behind": {"op": "mirror", "in_use": [], "beyond": [1], "report_only": true}
+  },
+  "target_descriptive": "accuracy at every in-use level within 5 points of the as-filmed accuracy (Tier A, not a pass/fail bar)"
+}

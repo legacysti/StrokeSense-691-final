@@ -1,0 +1,208 @@
+{
+  "alpha": 0.1,
+  "n_frames": 100,
+  "pck": {
+    "rtmpose": {
+      "court": 0.88,
+      "thetis": 0.795
+    },
+    "vitpose": {
+      "court": 0.878,
+      "thetis": 0.811
+    },
+    "mediapipe": {
+      "court": 0.792,
+      "thetis": 0.742
+    }
+  },
+  "pck_by_group": {
+    "rtmpose": {
+      "court": {
+        "head": 1.0,
+        "shoulders": 0.93,
+        "elbows": 0.91,
+        "wrists": 0.87,
+        "hips": 0.56,
+        "knees": 0.98,
+        "ankles": 0.97
+      },
+      "thetis": {
+        "head": 0.96,
+        "shoulders": 0.92,
+        "elbows": 0.82,
+        "wrists": 0.8,
+        "hips": 0.43,
+        "knees": 0.85,
+        "ankles": 0.87
+      }
+    },
+    "vitpose": {
+      "court": {
+        "head": 1.0,
+        "shoulders": 0.9,
+        "elbows": 0.89,
+        "wrists": 0.89,
+        "hips": 0.63,
+        "knees": 0.96,
+        "ankles": 0.94
+      },
+      "thetis": {
+        "head": 0.96,
+        "shoulders": 0.88,
+        "elbows": 0.87,
+        "wrists": 0.81,
+        "hips": 0.54,
+        "knees": 0.87,
+        "ankles": 0.82
+      }
+    },
+    "mediapipe": {
+      "court": {
+        "head": 0.96,
+        "shoulders": 0.87,
+        "elbows": 0.81,
+        "wrists": 0.73,
+        "hips": 0.41,
+        "knees": 0.92,
+        "ankles": 0.93
+      },
+      "thetis": {
+        "head": 0.9,
+        "shoulders": 0.89,
+        "elbows": 0.76,
+        "wrists": 0.72,
+        "hips": 0.33,
+        "knees": 0.82,
+        "ankles": 0.85
+      }
+    }
+  },
+  "pck_by_phase": {
+    "rtmpose": {
+      "court": {
+        "contact": 0.792,
+        "follow": 0.885,
+        "prep": 0.964
+      },
+      "thetis": {
+        "contact": 0.747,
+        "follow": 0.793,
+        "prep": 0.846
+      }
+    },
+    "vitpose": {
+      "court": {
+        "contact": 0.774,
+        "follow": 0.885,
+        "prep": 0.977
+      },
+      "thetis": {
+        "contact": 0.778,
+        "follow": 0.769,
+        "prep": 0.882
+      }
+    },
+    "mediapipe": {
+      "court": {
+        "contact": 0.633,
+        "follow": 0.832,
+        "prep": 0.914
+      },
+      "thetis": {
+        "contact": 0.701,
+        "follow": 0.716,
+        "prep": 0.805
+      }
+    }
+  },
+  "court_bslice": {
+    "rtmpose": {
+      "bslice": 0.846,
+      "other_court": 0.893,
+      "bslice_wrists": 0.821,
+      "other_wrists": 0.889
+    },
+    "vitpose": {
+      "bslice": 0.835,
+      "other_court": 0.895,
+      "bslice_wrists": 0.857,
+      "other_wrists": 0.903
+    },
+    "mediapipe": {
+      "bslice": 0.78,
+      "other_court": 0.797,
+      "bslice_wrists": 0.75,
+      "other_wrists": 0.722
+    }
+  },
+  "lr_swap_rate": {
+    "rtmpose": {
+      "court": 0.018,
+      "thetis": 0.006
+    },
+    "vitpose": {
+      "court": 0.014,
+      "thetis": 0.003
+    },
+    "mediapipe": {
+      "court": 0.018,
+      "thetis": 0.014
+    }
+  },
+  "median_err": {
+    "rtmpose": {
+      "court": 0.039,
+      "thetis": 0.049
+    },
+    "vitpose": {
+      "court": 0.045,
+      "thetis": 0.057
+    },
+    "mediapipe": {
+      "court": 0.053,
+      "thetis": 0.063
+    }
+  },
+  "spearman_disagree_vs_err_rtmpose": {
+    "court": 0.338,
+    "thetis": 0.285
+  },
+  "err_sd_by_joint_rtmpose": {
+    "court": {
+      "l_ankle": 0.0336,
+      "l_elbow": 0.0478,
+      "l_hip": 0.1145,
+      "l_knee": 0.0436,
+      "l_shoulder": 0.0367,
+      "l_wrist": 0.0554,
+      "nose": 0.0379,
+      "r_ankle": 0.031,
+      "r_elbow": 0.056,
+      "r_hip": 0.1148,
+      "r_knee": 0.0449,
+      "r_shoulder": 0.0539,
+      "r_wrist": 0.0574
+    },
+    "thetis": {
+      "l_ankle": 0.0542,
+      "l_elbow": 0.0632,
+      "l_hip": 0.1076,
+      "l_knee": 0.0698,
+      "l_shoulder": 0.0521,
+      "l_wrist": 0.1146,
+      "nose": 0.0449,
+      "r_ankle": 0.0612,
+      "r_elbow": 0.0683,
+      "r_hip": 0.1171,
+      "r_knee": 0.0556,
+      "r_shoulder": 0.053,
+      "r_wrist": 0.075
+    }
+  },
+  "intra_rater": {
+    "n_joints": 130,
+    "median_err": 0.034,
+    "pck_self": 0.915,
+    "p90_err": 0.094
+  }
+}

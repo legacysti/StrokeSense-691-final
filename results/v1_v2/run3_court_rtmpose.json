@@ -1,0 +1,859 @@
+{
+  "run": "run3_court",
+  "estimator": "rtmpose",
+  "models": [
+    "models\\encoder_rtmpose_s0.pt",
+    "models\\encoder_rtmpose_s1.pt",
+    "models\\encoder_rtmpose_s2.pt"
+  ],
+  "per_model": [
+    {
+      "model": "models\\encoder_rtmpose_s0.pt",
+      "acc_ball": 0.7028571428571428,
+      "acc_fault": 0.16,
+      "acc_shadow": 0.7142857142857143,
+      "skill_pro_ball": 0.2914261817932129,
+      "skill_pro_fault": 0.03546164557337761,
+      "skill_pro_shadow": 0.5750463008880615,
+      "skill_semipro_ball": 0.18832826614379883,
+      "skill_semipro_fault": 0.02590137906372547,
+      "skill_semipro_shadow": 0.2238387167453766
+    },
+    {
+      "model": "models\\encoder_rtmpose_s1.pt",
+      "acc_ball": 0.7542857142857143,
+      "acc_fault": 0.28,
+      "acc_shadow": 0.7252747252747253,
+      "skill_pro_ball": 0.573708713054657,
+      "skill_pro_fault": 0.10946047306060791,
+      "skill_pro_shadow": 0.7534031867980957,
+      "skill_semipro_ball": 0.30093005299568176,
+      "skill_semipro_fault": 0.06254401803016663,
+      "skill_semipro_shadow": 0.3032156825065613
+    },
+    {
+      "model": "models\\encoder_rtmpose_s2.pt",
+      "acc_ball": 0.7428571428571429,
+      "acc_fault": 0.21,
+      "acc_shadow": 0.7472527472527473,
+      "skill_pro_ball": 0.5083732008934021,
+      "skill_pro_fault": 0.04049953445792198,
+      "skill_pro_shadow": 0.6539148688316345,
+      "skill_semipro_ball": 0.3102318048477173,
+      "skill_semipro_fault": 0.07529055327177048,
+      "skill_semipro_shadow": 0.39994481205940247
+    }
+  ],
+  "per_model_mean_sd": {
+    "acc_ball": [
+      0.7333333333333334,
+      0.027004660721443505
+    ],
+    "acc_fault": [
+      0.21666666666666667,
+      0.0602771377334171
+    ],
+    "acc_shadow": [
+      0.728937728937729,
+      0.0167859915566148
+    ],
+    "skill_pro_ball": [
+      0.4578360319137573,
+      0.14777131301507718
+    ],
+    "skill_pro_fault": [
+      0.0618072176973025,
+      0.041345733046392476
+    ],
+    "skill_pro_shadow": [
+      0.6607881188392639,
+      0.08937687543280852
+    ],
+    "skill_semipro_ball": [
+      0.2664967079957326,
+      0.06785543178735641
+    ],
+    "skill_semipro_fault": [
+      0.05457865012188753,
+      0.02563996775882989
+    ],
+    "skill_semipro_shadow": [
+      0.3089997371037801,
+      0.08819541182723678
+    ]
+  },
+  "n_clips": 366,
+  "mishits_included": false,
+  "by_condition": {
+    "ball": {
+      "n": 175,
+      "acc": 0.7771428571428571,
+      "acc_ci95": [
+        0.7142857142857143,
+        0.8342857142857143
+      ],
+      "macro_f1": 0.7857475791257804,
+      "per_class_recall": {
+        "backhand": 1.0,
+        "backhand2h": 1.0,
+        "bslice": 0.3888888888888889,
+        "bvolley": 0.9047619047619048,
+        "foreflat": 0.8518518518518519,
+        "foreopen": 1.0,
+        "fslice": 0.7368421052631579,
+        "fvolley": 0.6842105263157895,
+        "serflat": 0.45
+      },
+      "confusion": {
+        "rows": [
+          "backhand",
+          "backhand2h",
+          "bslice",
+          "bvolley",
+          "foreflat",
+          "foreopen",
+          "fslice",
+          "fvolley",
+          "serflat"
+        ],
+        "cols": [
+          "backhand",
+          "backhand2h",
+          "bslice",
+          "bvolley",
+          "foreflat",
+          "foreopen",
+          "fslice",
+          "fvolley",
+          "serflat",
+          "serkick",
+          "serslice",
+          "smash"
+        ],
+        "matrix": [
+          [
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            21,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            1,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            19,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            23,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            2,
+            2,
+            14,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            13,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            11,
+            0
+          ]
+        ]
+      }
+    },
+    "fault": {
+      "n": 100,
+      "acc": 0.26,
+      "acc_ci95": [
+        0.17,
+        0.35
+      ],
+      "macro_f1": 0.2888888888888889,
+      "per_class_recall": {
+        "backhand2h": 0.7647058823529411,
+        "foreflat": 0.0,
+        "serflat": 0.0
+      },
+      "confusion": {
+        "rows": [
+          "backhand2h",
+          "foreflat",
+          "serflat"
+        ],
+        "cols": [
+          "backhand",
+          "backhand2h",
+          "bslice",
+          "bvolley",
+          "foreflat",
+          "foreopen",
+          "fslice",
+          "fvolley",
+          "serflat",
+          "serkick",
+          "serslice",
+          "smash"
+        ],
+        "matrix": [
+          [
+            2,
+            26,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            21,
+            0,
+            0,
+            2,
+            0,
+            9,
+            2,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            11,
+            0
+          ]
+        ]
+      }
+    },
+    "shadow": {
+      "n": 91,
+      "acc": 0.7582417582417582,
+      "acc_ci95": [
+        0.6703296703296703,
+        0.8461538461538461
+      ],
+      "macro_f1": 0.7478234326060413,
+      "per_class_recall": {
+        "backhand": 1.0,
+        "backhand2h": 1.0,
+        "bslice": 0.18181818181818182,
+        "bvolley": 0.9,
+        "foreflat": 1.0,
+        "foreopen": 1.0,
+        "fslice": 1.0,
+        "fvolley": 0.2727272727272727,
+        "serflat": 0.6
+      },
+      "confusion": {
+        "rows": [
+          "backhand",
+          "backhand2h",
+          "bslice",
+          "bvolley",
+          "foreflat",
+          "foreopen",
+          "fslice",
+          "fvolley",
+          "serflat"
+        ],
+        "cols": [
+          "backhand",
+          "backhand2h",
+          "bslice",
+          "bvolley",
+          "foreflat",
+          "foreopen",
+          "fslice",
+          "fvolley",
+          "serflat",
+          "serkick",
+          "serslice",
+          "smash"
+        ],
+        "matrix": [
+          [
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            2,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            5,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            4,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "all_non_fault": {
+    "n": 266,
+    "acc": 0.7706766917293233,
+    "acc_ci95": [
+      0.7180451127819549,
+      0.8233082706766918
+    ],
+    "macro_f1": 0.772708080080879,
+    "per_class_recall": {
+      "backhand": 1.0,
+      "backhand2h": 1.0,
+      "bslice": 0.3103448275862069,
+      "bvolley": 0.9032258064516129,
+      "foreflat": 0.9047619047619048,
+      "foreopen": 1.0,
+      "fslice": 0.8214285714285714,
+      "fvolley": 0.5333333333333333,
+      "serflat": 0.5
+    },
+    "confusion": {
+      "rows": [
+        "backhand",
+        "backhand2h",
+        "bslice",
+        "bvolley",
+        "foreflat",
+        "foreopen",
+        "fslice",
+        "fvolley",
+        "serflat"
+      ],
+      "cols": [
+        "backhand",
+        "backhand2h",
+        "bslice",
+        "bvolley",
+        "foreflat",
+        "foreopen",
+        "fslice",
+        "fvolley",
+        "serflat",
+        "serkick",
+        "serslice",
+        "smash"
+      ],
+      "matrix": [
+        [
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          31,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          1,
+          9,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          38,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2,
+          2,
+          23,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          10,
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          0,
+          15,
+          0
+        ]
+      ]
+    }
+  },
+  "skill_by_level_condition": [
+    {
+      "level": "pro",
+      "condition": "ball",
+      "mean": 0.4580000042915344,
+      "std": 0.30799999833106995,
+      "count": 87
+    },
+    {
+      "level": "pro",
+      "condition": "fault",
+      "mean": 0.06199999898672104,
+      "std": 0.11699999868869781,
+      "count": 53
+    },
+    {
+      "level": "pro",
+      "condition": "shadow",
+      "mean": 0.6610000133514404,
+      "std": 0.3330000042915344,
+      "count": 46
+    },
+    {
+      "level": "semipro",
+      "condition": "ball",
+      "mean": 0.26600000262260437,
+      "std": 0.32899999618530273,
+      "count": 88
+    },
+    {
+      "level": "semipro",
+      "condition": "fault",
+      "mean": 0.054999999701976776,
+      "std": 0.11100000143051147,
+      "count": 47
+    },
+    {
+      "level": "semipro",
+      "condition": "shadow",
+      "mean": 0.3089999854564667,
+      "std": 0.3449999988079071,
+      "count": 45
+    }
+  ],
+  "skill_by_fault": [
+    {
+      "stroke": "backhand2h",
+      "condition": "ball",
+      "fault": "none",
+      "mean": 0.33899998664855957,
+      "std": 0.2029999941587448,
+      "count": 21
+    },
+    {
+      "stroke": "backhand2h",
+      "condition": "fault",
+      "fault": "late_contact",
+      "mean": 0.06700000166893005,
+      "std": 0.08799999952316284,
+      "count": 12
+    },
+    {
+      "stroke": "backhand2h",
+      "condition": "fault",
+      "fault": "no_unit_turn",
+      "mean": 0.0,
+      "std": 0.0,
+      "count": 12
+    },
+    {
+      "stroke": "backhand2h",
+      "condition": "fault",
+      "fault": "short_follow_through",
+      "mean": 0.0989999994635582,
+      "std": 0.17800000309944153,
+      "count": 10
+    },
+    {
+      "stroke": "backhand2h",
+      "condition": "shadow",
+      "fault": "none",
+      "mean": 0.7369999885559082,
+      "std": 0.2540000081062317,
+      "count": 10
+    },
+    {
+      "stroke": "foreflat",
+      "condition": "ball",
+      "fault": "none",
+      "mean": 0.2879999876022339,
+      "std": 0.2800000011920929,
+      "count": 27
+    },
+    {
+      "stroke": "foreflat",
+      "condition": "fault",
+      "fault": "late_contact",
+      "mean": 0.007000000216066837,
+      "std": 0.014000000432133675,
+      "count": 11
+    },
+    {
+      "stroke": "foreflat",
+      "condition": "fault",
+      "fault": "no_unit_turn",
+      "mean": 0.0020000000949949026,
+      "std": 0.0020000000949949026,
+      "count": 13
+    },
+    {
+      "stroke": "foreflat",
+      "condition": "fault",
+      "fault": "short_follow_through",
+      "mean": 0.027000000700354576,
+      "std": 0.029999999329447746,
+      "count": 12
+    },
+    {
+      "stroke": "foreflat",
+      "condition": "shadow",
+      "fault": "none",
+      "mean": 0.6309999823570251,
+      "std": 0.3919999897480011,
+      "count": 15
+    },
+    {
+      "stroke": "serflat",
+      "condition": "ball",
+      "fault": "none",
+      "mean": 0.578000009059906,
+      "std": 0.3409999907016754,
+      "count": 20
+    },
+    {
+      "stroke": "serflat",
+      "condition": "fault",
+      "fault": "late_contact",
+      "mean": 0.30399999022483826,
+      "std": 0.14000000059604645,
+      "count": 9
+    },
+    {
+      "stroke": "serflat",
+      "condition": "fault",
+      "fault": "no_unit_turn",
+      "mean": 0.02800000086426735,
+      "std": 0.029999999329447746,
+      "count": 10
+    },
+    {
+      "stroke": "serflat",
+      "condition": "fault",
+      "fault": "short_follow_through",
+      "mean": 0.05400000140070915,
+      "std": 0.07000000029802322,
+      "count": 11
+    },
+    {
+      "stroke": "serflat",
+      "condition": "shadow",
+      "fault": "none",
+      "mean": 0.5550000071525574,
+      "std": 0.40400001406669617,
+      "count": 10
+    }
+  ]
+}

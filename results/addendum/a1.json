@@ -1,0 +1,273 @@
+{
+  "lock": "2026-12-01T10:09:27-10:00",
+  "clips": 300,
+  "config": "A_hip",
+  "A1_1_ig_deletion_fair_control": {
+    "mean_drop_top": 0.1305,
+    "mean_drop_block_random": 0.0296,
+    "ratio": 4.41,
+    "paired_difference_ci95": [
+      0.0769,
+      0.1257
+    ],
+    "1d_scattered_random_drop_for_reference": -0.0,
+    "status": "descriptive (the 1d gate stands)"
+  },
+  "A1_2_occlusion": {
+    "randomisation": {
+      "bar": "median Spearman(trained, fully randomised) < 0.3",
+      "stages": [
+        "stroke_head",
+        "blocks.3",
+        "blocks.2",
+        "blocks.1",
+        "blocks.0",
+        "stem"
+      ],
+      "median_spearman_by_stage": [
+        -0.105,
+        -0.057,
+        -0.023,
+        0.02,
+        -0.003,
+        0.026
+      ],
+      "fully_randomised": 0.026,
+      "passes": true,
+      "ig_1d_for_comparison": [
+        0.506,
+        0.473,
+        0.447,
+        0.428,
+        0.431,
+        0.409
+      ]
+    },
+    "deletion": {
+      "bar": "top 14 cells drop >= 2.0x 14 random cells, CI > 0",
+      "mean_drop_top": 0.3644,
+      "mean_drop_random": 0.0171,
+      "ratio": 21.32,
+      "paired_difference_ci95": [
+        0.3163,
+        0.3782
+      ],
+      "passes": true,
+      "note": "partly built in for occlusion: cells are ranked by their own single drops"
+    },
+    "passes": true
+  },
+  "A1_3_fault_localisation": {
+    "cases": [
+      {
+        "subject": "P1",
+        "stroke": "backhand2h",
+        "fault": "no_unit_turn",
+        "n_fault": 6,
+        "n_normal": 11,
+        "share_fault": 0.014,
+        "share_normal": 0.0545,
+        "ratio": 0.258,
+        "hit": false
+      },
+      {
+        "subject": "P1",
+        "stroke": "backhand2h",
+        "fault": "late_contact",
+        "n_fault": 7,
+        "n_normal": 11,
+        "share_fault": 0.1176,
+        "share_normal": 0.0701,
+        "ratio": 1.678,
+        "hit": true
+      },
+      {
+        "subject": "P1",
+        "stroke": "backhand2h",
+        "fault": "short_follow_through",
+        "n_fault": 5,
+        "n_normal": 11,
+        "share_fault": 0.0658,
+        "share_normal": 0.0278,
+        "ratio": 2.369,
+        "hit": true
+      },
+      {
+        "subject": "P1",
+        "stroke": "foreflat",
+        "fault": "no_unit_turn",
+        "n_fault": 7,
+        "n_normal": 16,
+        "share_fault": 0.0309,
+        "share_normal": 0.0333,
+        "ratio": 0.928,
+        "hit": false
+      },
+      {
+        "subject": "P1",
+        "stroke": "foreflat",
+        "fault": "late_contact",
+        "n_fault": 6,
+        "n_normal": 16,
+        "share_fault": 0.0914,
+        "share_normal": 0.1047,
+        "ratio": 0.873,
+        "hit": false
+      },
+      {
+        "subject": "P1",
+        "stroke": "foreflat",
+        "fault": "short_follow_through",
+        "n_fault": 7,
+        "n_normal": 16,
+        "share_fault": 0.0507,
+        "share_normal": 0.1014,
+        "ratio": 0.5,
+        "hit": false
+      },
+      {
+        "subject": "P1",
+        "stroke": "serflat",
+        "fault": "no_unit_turn",
+        "n_fault": 5,
+        "n_normal": 10,
+        "share_fault": 0.0235,
+        "share_normal": 0.0246,
+        "ratio": 0.955,
+        "hit": false
+      },
+      {
+        "subject": "P1",
+        "stroke": "serflat",
+        "fault": "late_contact",
+        "n_fault": 4,
+        "n_normal": 10,
+        "share_fault": 0.0582,
+        "share_normal": 0.2675,
+        "ratio": 0.218,
+        "hit": false
+      },
+      {
+        "subject": "P1",
+        "stroke": "serflat",
+        "fault": "short_follow_through",
+        "n_fault": 6,
+        "n_normal": 10,
+        "share_fault": 0.1044,
+        "share_normal": 0.0523,
+        "ratio": 1.997,
+        "hit": true
+      },
+      {
+        "subject": "P2",
+        "stroke": "backhand2h",
+        "fault": "no_unit_turn",
+        "n_fault": 6,
+        "n_normal": 10,
+        "share_fault": 0.048,
+        "share_normal": 0.09,
+        "ratio": 0.533,
+        "hit": false
+      },
+      {
+        "subject": "P2",
+        "stroke": "backhand2h",
+        "fault": "late_contact",
+        "n_fault": 5,
+        "n_normal": 10,
+        "share_fault": 0.0677,
+        "share_normal": 0.0623,
+        "ratio": 1.087,
+        "hit": true
+      },
+      {
+        "subject": "P2",
+        "stroke": "backhand2h",
+        "fault": "short_follow_through",
+        "n_fault": 5,
+        "n_normal": 10,
+        "share_fault": 0.0337,
+        "share_normal": 0.0394,
+        "ratio": 0.855,
+        "hit": false
+      },
+      {
+        "subject": "P2",
+        "stroke": "foreflat",
+        "fault": "no_unit_turn",
+        "n_fault": 6,
+        "n_normal": 11,
+        "share_fault": 0.0281,
+        "share_normal": 0.0436,
+        "ratio": 0.644,
+        "hit": false
+      },
+      {
+        "subject": "P2",
+        "stroke": "foreflat",
+        "fault": "late_contact",
+        "n_fault": 5,
+        "n_normal": 11,
+        "share_fault": 0.1921,
+        "share_normal": 0.1312,
+        "ratio": 1.464,
+        "hit": true
+      },
+      {
+        "subject": "P2",
+        "stroke": "foreflat",
+        "fault": "short_follow_through",
+        "n_fault": 5,
+        "n_normal": 11,
+        "share_fault": 0.0529,
+        "share_normal": 0.0859,
+        "ratio": 0.616,
+        "hit": false
+      },
+      {
+        "subject": "P2",
+        "stroke": "serflat",
+        "fault": "no_unit_turn",
+        "n_fault": 5,
+        "n_normal": 10,
+        "share_fault": 0.0209,
+        "share_normal": 0.0466,
+        "ratio": 0.449,
+        "hit": false
+      },
+      {
+        "subject": "P2",
+        "stroke": "serflat",
+        "fault": "late_contact",
+        "n_fault": 5,
+        "n_normal": 10,
+        "share_fault": 0.0651,
+        "share_normal": 0.1123,
+        "ratio": 0.58,
+        "hit": false
+      },
+      {
+        "subject": "P2",
+        "stroke": "serflat",
+        "fault": "short_follow_through",
+        "n_fault": 5,
+        "n_normal": 10,
+        "share_fault": 0.0542,
+        "share_normal": 0.0858,
+        "ratio": 0.631,
+        "hit": false
+      }
+    ],
+    "hits": 5,
+    "n_cases": 18,
+    "by_type": {
+      "late_contact": "3/6",
+      "no_unit_turn": "0/6",
+      "short_follow_through": "2/6"
+    },
+    "passes": false,
+    "bar": ">= 13/18 hits and >= 4/6 in 2 of 3 fault types (the original Test A bar)",
+    "tier": "A, flagged: court acted faults seen before"
+  },
+  "minutes": 0.2
+}

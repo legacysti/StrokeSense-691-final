@@ -1,0 +1,456 @@
+{
+  "prereg": "specs/prereg_expert_compare.md (locked 2026-11-29 12:12 HST)",
+  "estimator": "rtmpose",
+  "reference": "THETIS experts (p32-p55), same stroke",
+  "contact_detector": "D2 (addendum 1, locked 2026-11-29 ~14:40)",
+  "sanity_thetis_loso": {
+    "backhand2h": {
+      "n_expert": 72,
+      "n_beginner": 93,
+      "median_dev_expert": 1.054,
+      "median_dev_beginner": 1.287,
+      "auc_beginner_more_deviant": 0.743
+    },
+    "foreflat": {
+      "n_expert": 72,
+      "n_beginner": 93,
+      "median_dev_expert": 1.054,
+      "median_dev_beginner": 1.155,
+      "auc_beginner_more_deviant": 0.625
+    },
+    "serflat": {
+      "n_expert": 72,
+      "n_beginner": 93,
+      "median_dev_expert": 1.063,
+      "median_dev_beginner": 1.315,
+      "auc_beginner_more_deviant": 0.729
+    }
+  },
+  "test_A": {
+    "n_cases": 18,
+    "hits": 15,
+    "rank1": 11,
+    "fault_types_with_4of6": 3,
+    "PASS": true,
+    "bar": ">=13/18 hits AND >=4/6 in >=2 of 3 fault types",
+    "ig_same_rule_hits": 9,
+    "per_fault": [
+      {
+        "fault": "late_contact",
+        "hits": 5,
+        "n": 6,
+        "rank1": 2,
+        "ratio_mean": 1.326
+      },
+      {
+        "fault": "no_unit_turn",
+        "hits": 4,
+        "n": 6,
+        "rank1": 4,
+        "ratio_mean": 1.137
+      },
+      {
+        "fault": "short_follow_through",
+        "hits": 6,
+        "n": 6,
+        "rank1": 5,
+        "ratio_mean": 1.336
+      }
+    ],
+    "cases": [
+      {
+        "stroke": "backhand2h",
+        "player": "P1",
+        "fault": "no_unit_turn",
+        "cue": "unit turn (shoulders+hips, prep)",
+        "share_fault": 0.1057,
+        "share_normal": 0.1094,
+        "ratio": 0.967,
+        "hit": false,
+        "rank1": false,
+        "n_fault": 6,
+        "n_normal": 11
+      },
+      {
+        "stroke": "backhand2h",
+        "player": "P1",
+        "fault": "late_contact",
+        "cue": "contact point (racket arm, contact)",
+        "share_fault": 0.0422,
+        "share_normal": 0.027,
+        "ratio": 1.561,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 7,
+        "n_normal": 11
+      },
+      {
+        "stroke": "backhand2h",
+        "player": "P1",
+        "fault": "short_follow_through",
+        "cue": "follow-through (racket arm, follow)",
+        "share_fault": 0.122,
+        "share_normal": 0.0626,
+        "ratio": 1.948,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 5,
+        "n_normal": 11
+      },
+      {
+        "stroke": "backhand2h",
+        "player": "P2",
+        "fault": "no_unit_turn",
+        "cue": "unit turn (shoulders+hips, prep)",
+        "share_fault": 0.1438,
+        "share_normal": 0.112,
+        "ratio": 1.284,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 6,
+        "n_normal": 10
+      },
+      {
+        "stroke": "backhand2h",
+        "player": "P2",
+        "fault": "late_contact",
+        "cue": "contact point (racket arm, contact)",
+        "share_fault": 0.027,
+        "share_normal": 0.0233,
+        "ratio": 1.16,
+        "hit": true,
+        "rank1": false,
+        "n_fault": 5,
+        "n_normal": 10
+      },
+      {
+        "stroke": "backhand2h",
+        "player": "P2",
+        "fault": "short_follow_through",
+        "cue": "follow-through (racket arm, follow)",
+        "share_fault": 0.0953,
+        "share_normal": 0.0702,
+        "ratio": 1.358,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 5,
+        "n_normal": 10
+      },
+      {
+        "stroke": "foreflat",
+        "player": "P1",
+        "fault": "no_unit_turn",
+        "cue": "unit turn (shoulders+hips, prep)",
+        "share_fault": 0.0765,
+        "share_normal": 0.1094,
+        "ratio": 0.699,
+        "hit": false,
+        "rank1": false,
+        "n_fault": 7,
+        "n_normal": 16
+      },
+      {
+        "stroke": "foreflat",
+        "player": "P1",
+        "fault": "late_contact",
+        "cue": "contact point (racket arm, contact)",
+        "share_fault": 0.032,
+        "share_normal": 0.0311,
+        "ratio": 1.027,
+        "hit": true,
+        "rank1": false,
+        "n_fault": 6,
+        "n_normal": 16
+      },
+      {
+        "stroke": "foreflat",
+        "player": "P1",
+        "fault": "short_follow_through",
+        "cue": "follow-through (racket arm, follow)",
+        "share_fault": 0.1425,
+        "share_normal": 0.108,
+        "ratio": 1.319,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 7,
+        "n_normal": 16
+      },
+      {
+        "stroke": "foreflat",
+        "player": "P2",
+        "fault": "no_unit_turn",
+        "cue": "unit turn (shoulders+hips, prep)",
+        "share_fault": 0.0951,
+        "share_normal": 0.0853,
+        "ratio": 1.116,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 6,
+        "n_normal": 11
+      },
+      {
+        "stroke": "foreflat",
+        "player": "P2",
+        "fault": "late_contact",
+        "cue": "contact point (racket arm, contact)",
+        "share_fault": 0.0269,
+        "share_normal": 0.0319,
+        "ratio": 0.842,
+        "hit": false,
+        "rank1": false,
+        "n_fault": 5,
+        "n_normal": 11
+      },
+      {
+        "stroke": "foreflat",
+        "player": "P2",
+        "fault": "short_follow_through",
+        "cue": "follow-through (racket arm, follow)",
+        "share_fault": 0.1264,
+        "share_normal": 0.1143,
+        "ratio": 1.105,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 5,
+        "n_normal": 11
+      },
+      {
+        "stroke": "serflat",
+        "player": "P1",
+        "fault": "no_unit_turn",
+        "cue": "unit turn (shoulders+hips, prep)",
+        "share_fault": 0.1344,
+        "share_normal": 0.107,
+        "ratio": 1.256,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 5,
+        "n_normal": 10
+      },
+      {
+        "stroke": "serflat",
+        "player": "P1",
+        "fault": "late_contact",
+        "cue": "contact point (racket arm, contact)",
+        "share_fault": 0.0381,
+        "share_normal": 0.0297,
+        "ratio": 1.285,
+        "hit": true,
+        "rank1": false,
+        "n_fault": 4,
+        "n_normal": 10
+      },
+      {
+        "stroke": "serflat",
+        "player": "P1",
+        "fault": "short_follow_through",
+        "cue": "follow-through (racket arm, follow)",
+        "share_fault": 0.0955,
+        "share_normal": 0.084,
+        "ratio": 1.137,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 6,
+        "n_normal": 10
+      },
+      {
+        "stroke": "serflat",
+        "player": "P2",
+        "fault": "no_unit_turn",
+        "cue": "unit turn (shoulders+hips, prep)",
+        "share_fault": 0.1554,
+        "share_normal": 0.1035,
+        "ratio": 1.501,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 5,
+        "n_normal": 10
+      },
+      {
+        "stroke": "serflat",
+        "player": "P2",
+        "fault": "late_contact",
+        "cue": "contact point (racket arm, contact)",
+        "share_fault": 0.0567,
+        "share_normal": 0.0273,
+        "ratio": 2.078,
+        "hit": true,
+        "rank1": true,
+        "n_fault": 5,
+        "n_normal": 10
+      },
+      {
+        "stroke": "serflat",
+        "player": "P2",
+        "fault": "short_follow_through",
+        "cue": "follow-through (racket arm, follow)",
+        "share_fault": 0.1156,
+        "share_normal": 0.1004,
+        "ratio": 1.152,
+        "hit": true,
+        "rank1": false,
+        "n_fault": 5,
+        "n_normal": 10
+      }
+    ]
+  },
+  "test_B": {
+    "shoulder_turn": {
+      "fault": "no_unit_turn",
+      "cases": [
+        {
+          "stroke": "foreflat",
+          "player": "P1",
+          "fault_median": 0.453,
+          "normal_median": 0.015,
+          "expected_direction": true,
+          "n_fault": 7,
+          "n_normal": 16
+        },
+        {
+          "stroke": "foreflat",
+          "player": "P2",
+          "fault_median": 0.493,
+          "normal_median": 0.034,
+          "expected_direction": true,
+          "n_fault": 6,
+          "n_normal": 11
+        },
+        {
+          "stroke": "backhand2h",
+          "player": "P1",
+          "fault_median": 0.391,
+          "normal_median": 0.031,
+          "expected_direction": true,
+          "n_fault": 6,
+          "n_normal": 11
+        },
+        {
+          "stroke": "backhand2h",
+          "player": "P2",
+          "fault_median": 0.028,
+          "normal_median": 0.052,
+          "expected_direction": false,
+          "n_fault": 6,
+          "n_normal": 10
+        },
+        {
+          "stroke": "serflat",
+          "player": "P1",
+          "fault_median": 0.54,
+          "normal_median": 0.012,
+          "expected_direction": true,
+          "n_fault": 5,
+          "n_normal": 10
+        },
+        {
+          "stroke": "serflat",
+          "player": "P2",
+          "fault_median": 0.498,
+          "normal_median": 0.025,
+          "expected_direction": true,
+          "n_fault": 5,
+          "n_normal": 10
+        }
+      ],
+      "direction_ok": 5,
+      "n_cases": 6,
+      "needed": 5,
+      "auc": 0.865,
+      "PASS": true
+    },
+    "follow_through": {
+      "fault": "short_follow_through",
+      "cases": [
+        {
+          "stroke": "foreflat",
+          "player": "P1",
+          "fault_median": 0.539,
+          "normal_median": 1.205,
+          "expected_direction": true,
+          "n_fault": 7,
+          "n_normal": 16
+        },
+        {
+          "stroke": "foreflat",
+          "player": "P2",
+          "fault_median": 0.742,
+          "normal_median": 1.494,
+          "expected_direction": true,
+          "n_fault": 5,
+          "n_normal": 11
+        },
+        {
+          "stroke": "backhand2h",
+          "player": "P1",
+          "fault_median": 0.409,
+          "normal_median": 0.826,
+          "expected_direction": true,
+          "n_fault": 5,
+          "n_normal": 11
+        },
+        {
+          "stroke": "backhand2h",
+          "player": "P2",
+          "fault_median": 0.257,
+          "normal_median": 0.712,
+          "expected_direction": true,
+          "n_fault": 5,
+          "n_normal": 10
+        },
+        {
+          "stroke": "serflat",
+          "player": "P1",
+          "fault_median": 0.645,
+          "normal_median": 0.812,
+          "expected_direction": true,
+          "n_fault": 6,
+          "n_normal": 10
+        },
+        {
+          "stroke": "serflat",
+          "player": "P2",
+          "fault_median": 0.464,
+          "normal_median": 1.053,
+          "expected_direction": true,
+          "n_fault": 5,
+          "n_normal": 10
+        }
+      ],
+      "direction_ok": 6,
+      "n_cases": 6,
+      "needed": 5,
+      "auc": 0.796,
+      "PASS": true
+    },
+    "contact_height": {
+      "fault": "late_contact",
+      "cases": [
+        {
+          "stroke": "serflat",
+          "player": "P1",
+          "fault_median": -0.353,
+          "normal_median": -0.471,
+          "expected_direction": false,
+          "n_fault": 4,
+          "n_normal": 10
+        },
+        {
+          "stroke": "serflat",
+          "player": "P2",
+          "fault_median": -0.119,
+          "normal_median": -0.118,
+          "expected_direction": true,
+          "n_fault": 5,
+          "n_normal": 10
+        }
+      ],
+      "direction_ok": 1,
+      "n_cases": 2,
+      "needed": 2,
+      "auc": 0.428,
+      "PASS": false
+    }
+  },
+  "timestamp_note": "contact_detector timestamp corrected 2026-11-29 15:15 (was a wrong '15:20')"
+}

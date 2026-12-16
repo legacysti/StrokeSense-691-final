@@ -1,0 +1,16 @@
+{
+  "config": "A_hip",
+  "clips": 1980,
+  "players": 55,
+  "bar": 0.5,
+  "score": "5-seed mean style score per clip (held-out players)",
+  "icc_all": 0.7657,
+  "icc_all_ci95": [
+    0.6858,
+    0.8247
+  ],
+  "verdict": "player-level",
+  "icc_within_beginners": 0.4914,
+  "icc_within_experts": 0.5353,
+  "note": "Skill labels are per player, so some player-level consistency is built in. The within-group ICCs (descriptive) ask whether the score separates players even inside one label."
+}

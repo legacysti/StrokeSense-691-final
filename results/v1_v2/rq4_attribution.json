@@ -1,0 +1,534 @@
+{
+  "estimator": "rtmpose",
+  "n_models": 3,
+  "baseline": "zero pose",
+  "ig_steps": 32,
+  "contact": "annotated (DATA_FACTS.md s.4); serves/smash excluded from phase-based numbers",
+  "stroke_head_cue_share": {
+    "thetis": {
+      "backhand": {
+        "unit turn (shoulders+hips, prep)": 0.065,
+        "contact point (racket arm, contact)": 0.039,
+        "follow-through (racket arm, follow)": 0.092
+      },
+      "backhand2h": {
+        "unit turn (shoulders+hips, prep)": 0.051,
+        "contact point (racket arm, contact)": 0.03,
+        "follow-through (racket arm, follow)": 0.093
+      },
+      "bslice": {
+        "unit turn (shoulders+hips, prep)": 0.051,
+        "contact point (racket arm, contact)": 0.04,
+        "follow-through (racket arm, follow)": 0.094
+      },
+      "bvolley": {
+        "unit turn (shoulders+hips, prep)": 0.043,
+        "contact point (racket arm, contact)": 0.03,
+        "follow-through (racket arm, follow)": 0.079
+      },
+      "foreflat": {
+        "unit turn (shoulders+hips, prep)": 0.06,
+        "contact point (racket arm, contact)": 0.036,
+        "follow-through (racket arm, follow)": 0.064
+      },
+      "foreopen": {
+        "unit turn (shoulders+hips, prep)": 0.063,
+        "contact point (racket arm, contact)": 0.031,
+        "follow-through (racket arm, follow)": 0.067
+      },
+      "fslice": {
+        "unit turn (shoulders+hips, prep)": 0.078,
+        "contact point (racket arm, contact)": 0.034,
+        "follow-through (racket arm, follow)": 0.063
+      },
+      "fvolley": {
+        "unit turn (shoulders+hips, prep)": 0.066,
+        "contact point (racket arm, contact)": 0.035,
+        "follow-through (racket arm, follow)": 0.09
+      }
+    },
+    "court_ball": {
+      "backhand": {
+        "unit turn (shoulders+hips, prep)": 0.086,
+        "contact point (racket arm, contact)": 0.042,
+        "follow-through (racket arm, follow)": 0.095
+      },
+      "backhand2h": {
+        "unit turn (shoulders+hips, prep)": 0.075,
+        "contact point (racket arm, contact)": 0.028,
+        "follow-through (racket arm, follow)": 0.076
+      },
+      "bslice": {
+        "unit turn (shoulders+hips, prep)": 0.066,
+        "contact point (racket arm, contact)": 0.042,
+        "follow-through (racket arm, follow)": 0.093
+      },
+      "bvolley": {
+        "unit turn (shoulders+hips, prep)": 0.071,
+        "contact point (racket arm, contact)": 0.027,
+        "follow-through (racket arm, follow)": 0.056
+      },
+      "foreflat": {
+        "unit turn (shoulders+hips, prep)": 0.071,
+        "contact point (racket arm, contact)": 0.031,
+        "follow-through (racket arm, follow)": 0.065
+      },
+      "foreopen": {
+        "unit turn (shoulders+hips, prep)": 0.085,
+        "contact point (racket arm, contact)": 0.026,
+        "follow-through (racket arm, follow)": 0.056
+      },
+      "fslice": {
+        "unit turn (shoulders+hips, prep)": 0.095,
+        "contact point (racket arm, contact)": 0.038,
+        "follow-through (racket arm, follow)": 0.057
+      },
+      "fvolley": {
+        "unit turn (shoulders+hips, prep)": 0.095,
+        "contact point (racket arm, contact)": 0.027,
+        "follow-through (racket arm, follow)": 0.072
+      }
+    }
+  },
+  "skill_head_fault_vs_normal": [
+    {
+      "stroke": "backhand2h",
+      "player": "P1",
+      "fault": "no_unit_turn",
+      "cue": "unit turn (shoulders+hips, prep)",
+      "share_fault": 0.0707,
+      "share_normal": 0.0773,
+      "n_fault": 6,
+      "n_normal": 11
+    },
+    {
+      "stroke": "backhand2h",
+      "player": "P1",
+      "fault": "late_contact",
+      "cue": "contact point (racket arm, contact)",
+      "share_fault": 0.021,
+      "share_normal": 0.0235,
+      "n_fault": 7,
+      "n_normal": 11
+    },
+    {
+      "stroke": "backhand2h",
+      "player": "P1",
+      "fault": "short_follow_through",
+      "cue": "follow-through (racket arm, follow)",
+      "share_fault": 0.0359,
+      "share_normal": 0.0511,
+      "n_fault": 5,
+      "n_normal": 11
+    },
+    {
+      "stroke": "backhand2h",
+      "player": "P2",
+      "fault": "no_unit_turn",
+      "cue": "unit turn (shoulders+hips, prep)",
+      "share_fault": 0.0844,
+      "share_normal": 0.1021,
+      "n_fault": 6,
+      "n_normal": 10
+    },
+    {
+      "stroke": "backhand2h",
+      "player": "P2",
+      "fault": "late_contact",
+      "cue": "contact point (racket arm, contact)",
+      "share_fault": 0.0208,
+      "share_normal": 0.0176,
+      "n_fault": 5,
+      "n_normal": 10
+    },
+    {
+      "stroke": "backhand2h",
+      "player": "P2",
+      "fault": "short_follow_through",
+      "cue": "follow-through (racket arm, follow)",
+      "share_fault": 0.0414,
+      "share_normal": 0.0384,
+      "n_fault": 5,
+      "n_normal": 10
+    },
+    {
+      "stroke": "foreflat",
+      "player": "P1",
+      "fault": "no_unit_turn",
+      "cue": "unit turn (shoulders+hips, prep)",
+      "share_fault": 0.0647,
+      "share_normal": 0.0779,
+      "n_fault": 7,
+      "n_normal": 16
+    },
+    {
+      "stroke": "foreflat",
+      "player": "P1",
+      "fault": "late_contact",
+      "cue": "contact point (racket arm, contact)",
+      "share_fault": 0.0248,
+      "share_normal": 0.0294,
+      "n_fault": 6,
+      "n_normal": 16
+    },
+    {
+      "stroke": "foreflat",
+      "player": "P1",
+      "fault": "short_follow_through",
+      "cue": "follow-through (racket arm, follow)",
+      "share_fault": 0.0603,
+      "share_normal": 0.0479,
+      "n_fault": 7,
+      "n_normal": 16
+    },
+    {
+      "stroke": "foreflat",
+      "player": "P2",
+      "fault": "no_unit_turn",
+      "cue": "unit turn (shoulders+hips, prep)",
+      "share_fault": 0.0863,
+      "share_normal": 0.068,
+      "n_fault": 6,
+      "n_normal": 11
+    },
+    {
+      "stroke": "foreflat",
+      "player": "P2",
+      "fault": "late_contact",
+      "cue": "contact point (racket arm, contact)",
+      "share_fault": 0.0162,
+      "share_normal": 0.0242,
+      "n_fault": 5,
+      "n_normal": 11
+    },
+    {
+      "stroke": "foreflat",
+      "player": "P2",
+      "fault": "short_follow_through",
+      "cue": "follow-through (racket arm, follow)",
+      "share_fault": 0.0448,
+      "share_normal": 0.0639,
+      "n_fault": 5,
+      "n_normal": 11
+    }
+  ],
+  "group_share_by_stroke": {
+    "thetis": {
+      "backhand": {
+        "head": 0.0689999982714653,
+        "shoulders": 0.07500000298023224,
+        "racket elbow": 0.05299999937415123,
+        "other elbow": 0.05000000074505806,
+        "racket wrist": 0.09200000017881393,
+        "other wrist": 0.04399999976158142,
+        "hips": 0.008999999612569809,
+        "knees+ankles": 0.0689999982714653
+      },
+      "backhand2h": {
+        "head": 0.07699999958276749,
+        "shoulders": 0.07500000298023224,
+        "racket elbow": 0.0560000017285347,
+        "other elbow": 0.04600000008940697,
+        "racket wrist": 0.06300000101327896,
+        "other wrist": 0.061000000685453415,
+        "hips": 0.009999999776482582,
+        "knees+ankles": 0.06300000101327896
+      },
+      "bslice": {
+        "head": 0.06599999964237213,
+        "shoulders": 0.07699999958276749,
+        "racket elbow": 0.04800000041723251,
+        "other elbow": 0.05299999937415123,
+        "racket wrist": 0.08699999749660492,
+        "other wrist": 0.04899999871850014,
+        "hips": 0.008999999612569809,
+        "knees+ankles": 0.061000000685453415
+      },
+      "bvolley": {
+        "head": 0.08100000023841858,
+        "shoulders": 0.06400000303983688,
+        "racket elbow": 0.05700000002980232,
+        "other elbow": 0.05299999937415123,
+        "racket wrist": 0.05400000140070915,
+        "other wrist": 0.07500000298023224,
+        "hips": 0.009999999776482582,
+        "knees+ankles": 0.06700000166893005
+      },
+      "foreflat": {
+        "head": 0.07100000232458115,
+        "shoulders": 0.06599999964237213,
+        "racket elbow": 0.04699999839067459,
+        "other elbow": 0.06499999761581421,
+        "racket wrist": 0.0689999982714653,
+        "other wrist": 0.04600000008940697,
+        "hips": 0.008999999612569809,
+        "knees+ankles": 0.07699999958276749
+      },
+      "foreopen": {
+        "head": 0.0560000017285347,
+        "shoulders": 0.05999999865889549,
+        "racket elbow": 0.0430000014603138,
+        "other elbow": 0.052000001072883606,
+        "racket wrist": 0.07599999755620956,
+        "other wrist": 0.04399999976158142,
+        "hips": 0.008999999612569809,
+        "knees+ankles": 0.07400000095367432
+      },
+      "fslice": {
+        "head": 0.06599999964237213,
+        "shoulders": 0.08900000154972076,
+        "racket elbow": 0.05299999937415123,
+        "other elbow": 0.06499999761581421,
+        "racket wrist": 0.06700000166893005,
+        "other wrist": 0.03799999877810478,
+        "hips": 0.00800000037997961,
+        "knees+ankles": 0.06400000303983688
+      },
+      "fvolley": {
+        "head": 0.07800000160932541,
+        "shoulders": 0.09399999678134918,
+        "racket elbow": 0.0560000017285347,
+        "other elbow": 0.06199999898672104,
+        "racket wrist": 0.07100000232458115,
+        "other wrist": 0.03200000151991844,
+        "hips": 0.008999999612569809,
+        "knees+ankles": 0.057999998331069946
+      },
+      "serflat": {
+        "head": 0.06300000101327896,
+        "shoulders": 0.07400000095367432,
+        "racket elbow": 0.050999999046325684,
+        "other elbow": 0.054999999701976776,
+        "racket wrist": 0.057999998331069946,
+        "other wrist": 0.04500000178813934,
+        "hips": 0.007000000216066837,
+        "knees+ankles": 0.07000000029802322
+      },
+      "serkick": {
+        "head": 0.06499999761581421,
+        "shoulders": 0.07100000232458115,
+        "racket elbow": 0.05700000002980232,
+        "other elbow": 0.05299999937415123,
+        "racket wrist": 0.06199999898672104,
+        "other wrist": 0.04600000008940697,
+        "hips": 0.007000000216066837,
+        "knees+ankles": 0.06700000166893005
+      },
+      "serslice": {
+        "head": 0.07000000029802322,
+        "shoulders": 0.07500000298023224,
+        "racket elbow": 0.05299999937415123,
+        "other elbow": 0.05400000140070915,
+        "racket wrist": 0.057999998331069946,
+        "other wrist": 0.04800000041723251,
+        "hips": 0.00800000037997961,
+        "knees+ankles": 0.06700000166893005
+      },
+      "smash": {
+        "head": 0.0820000022649765,
+        "shoulders": 0.07999999821186066,
+        "racket elbow": 0.050999999046325684,
+        "other elbow": 0.05700000002980232,
+        "racket wrist": 0.06499999761581421,
+        "other wrist": 0.04500000178813934,
+        "hips": 0.00800000037997961,
+        "knees+ankles": 0.06199999898672104
+      }
+    },
+    "court_ball": {
+      "backhand": {
+        "head": 0.0820000022649765,
+        "shoulders": 0.08500000089406967,
+        "racket elbow": 0.06199999898672104,
+        "other elbow": 0.04899999871850014,
+        "racket wrist": 0.0949999988079071,
+        "other wrist": 0.04100000113248825,
+        "hips": 0.007000000216066837,
+        "knees+ankles": 0.06300000101327896
+      },
+      "backhand2h": {
+        "head": 0.0729999989271164,
+        "shoulders": 0.07699999958276749,
+        "racket elbow": 0.05700000002980232,
+        "other elbow": 0.04600000008940697,
+        "racket wrist": 0.06199999898672104,
+        "other wrist": 0.06499999761581421,
+        "hips": 0.008999999612569809,
+        "knees+ankles": 0.06599999964237213
+      },
+      "bslice": {
+        "head": 0.07699999958276749,
+        "shoulders": 0.07400000095367432,
+        "racket elbow": 0.054999999701976776,
+        "other elbow": 0.05999999865889549,
+        "racket wrist": 0.09799999743700027,
+        "other wrist": 0.04899999871850014,
+        "hips": 0.007000000216066837,
+        "knees+ankles": 0.06300000101327896
+      },
+      "bvolley": {
+        "head": 0.07999999821186066,
+        "shoulders": 0.06700000166893005,
+        "racket elbow": 0.05999999865889549,
+        "other elbow": 0.05299999937415123,
+        "racket wrist": 0.04699999839067459,
+        "other wrist": 0.061000000685453415,
+        "hips": 0.009999999776482582,
+        "knees+ankles": 0.07699999958276749
+      },
+      "foreflat": {
+        "head": 0.061000000685453415,
+        "shoulders": 0.07500000298023224,
+        "racket elbow": 0.04600000008940697,
+        "other elbow": 0.07100000232458115,
+        "racket wrist": 0.06300000101327896,
+        "other wrist": 0.04399999976158142,
+        "hips": 0.00800000037997961,
+        "knees+ankles": 0.07900000363588333
+      },
+      "foreopen": {
+        "head": 0.06199999898672104,
+        "shoulders": 0.07500000298023224,
+        "racket elbow": 0.04500000178813934,
+        "other elbow": 0.057999998331069946,
+        "racket wrist": 0.054999999701976776,
+        "other wrist": 0.04399999976158142,
+        "hips": 0.007000000216066837,
+        "knees+ankles": 0.0729999989271164
+      },
+      "fslice": {
+        "head": 0.054999999701976776,
+        "shoulders": 0.0949999988079071,
+        "racket elbow": 0.05400000140070915,
+        "other elbow": 0.06800000369548798,
+        "racket wrist": 0.05999999865889549,
+        "other wrist": 0.04399999976158142,
+        "hips": 0.00800000037997961,
+        "knees+ankles": 0.07000000029802322
+      },
+      "fvolley": {
+        "head": 0.0729999989271164,
+        "shoulders": 0.10000000149011612,
+        "racket elbow": 0.052000001072883606,
+        "other elbow": 0.06700000166893005,
+        "racket wrist": 0.0560000017285347,
+        "other wrist": 0.03500000014901161,
+        "hips": 0.008999999612569809,
+        "knees+ankles": 0.06499999761581421
+      },
+      "serflat": {
+        "head": 0.06700000166893005,
+        "shoulders": 0.07599999755620956,
+        "racket elbow": 0.050999999046325684,
+        "other elbow": 0.05400000140070915,
+        "racket wrist": 0.05000000074505806,
+        "other wrist": 0.0430000014603138,
+        "hips": 0.006000000052154064,
+        "knees+ankles": 0.0689999982714653
+      }
+    }
+  },
+  "stroke_head_cue_vs_chance": {
+    "thetis": {
+      "backhand": {
+        "unit turn (shoulders+hips, prep)": 0.64,
+        "contact point (racket arm, contact)": 1.62,
+        "follow-through (racket arm, follow)": 1.44
+      },
+      "backhand2h": {
+        "unit turn (shoulders+hips, prep)": 0.52,
+        "contact point (racket arm, contact)": 1.28,
+        "follow-through (racket arm, follow)": 1.4
+      },
+      "bslice": {
+        "unit turn (shoulders+hips, prep)": 0.56,
+        "contact point (racket arm, contact)": 1.68,
+        "follow-through (racket arm, follow)": 1.29
+      },
+      "bvolley": {
+        "unit turn (shoulders+hips, prep)": 0.5,
+        "contact point (racket arm, contact)": 1.24,
+        "follow-through (racket arm, follow)": 1.05
+      },
+      "foreflat": {
+        "unit turn (shoulders+hips, prep)": 0.59,
+        "contact point (racket arm, contact)": 1.51,
+        "follow-through (racket arm, follow)": 1.01
+      },
+      "foreopen": {
+        "unit turn (shoulders+hips, prep)": 0.57,
+        "contact point (racket arm, contact)": 1.31,
+        "follow-through (racket arm, follow)": 1.16
+      },
+      "fslice": {
+        "unit turn (shoulders+hips, prep)": 0.81,
+        "contact point (racket arm, contact)": 1.44,
+        "follow-through (racket arm, follow)": 0.91
+      },
+      "fvolley": {
+        "unit turn (shoulders+hips, prep)": 0.81,
+        "contact point (racket arm, contact)": 1.45,
+        "follow-through (racket arm, follow)": 1.14
+      }
+    },
+    "court_ball": {
+      "backhand": {
+        "unit turn (shoulders+hips, prep)": 0.83,
+        "contact point (racket arm, contact)": 1.76,
+        "follow-through (racket arm, follow)": 1.51
+      },
+      "backhand2h": {
+        "unit turn (shoulders+hips, prep)": 0.67,
+        "contact point (racket arm, contact)": 1.17,
+        "follow-through (racket arm, follow)": 1.35
+      },
+      "bslice": {
+        "unit turn (shoulders+hips, prep)": 0.65,
+        "contact point (racket arm, contact)": 1.76,
+        "follow-through (racket arm, follow)": 1.41
+      },
+      "bvolley": {
+        "unit turn (shoulders+hips, prep)": 0.62,
+        "contact point (racket arm, contact)": 1.13,
+        "follow-through (racket arm, follow)": 1.0
+      },
+      "foreflat": {
+        "unit turn (shoulders+hips, prep)": 0.69,
+        "contact point (racket arm, contact)": 1.29,
+        "follow-through (racket arm, follow)": 1.01
+      },
+      "foreopen": {
+        "unit turn (shoulders+hips, prep)": 0.75,
+        "contact point (racket arm, contact)": 1.09,
+        "follow-through (racket arm, follow)": 1.02
+      },
+      "fslice": {
+        "unit turn (shoulders+hips, prep)": 0.88,
+        "contact point (racket arm, contact)": 1.57,
+        "follow-through (racket arm, follow)": 0.96
+      },
+      "fvolley": {
+        "unit turn (shoulders+hips, prep)": 0.91,
+        "contact point (racket arm, contact)": 1.14,
+        "follow-through (racket arm, follow)": 1.15
+      }
+    }
+  },
+  "skill_head_summary": {
+    "late_contact": {
+      "ratio_mean": 0.897,
+      "n_cases": 4,
+      "cases_up": 1
+    },
+    "no_unit_turn": {
+      "ratio_mean": 0.96,
+      "n_cases": 4,
+      "cases_up": 1
+    },
+    "short_follow_through": {
+      "ratio_mean": 0.935,
+      "n_cases": 4,
+      "cases_up": 2
+    }
+  }
+}

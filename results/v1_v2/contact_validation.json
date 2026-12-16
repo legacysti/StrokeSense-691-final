@@ -1,0 +1,155 @@
+{
+  "reference": "audio, later-of-two-clicks rule, chosen click >= 25 dB, real-ball clips",
+  "n_usable": 148,
+  "n_by_player": {
+    "P1": 80,
+    "P2": 68
+  },
+  "step1_audio_rule_check": {
+    "n": 78,
+    "median_abs_D0_vs_audio_rule": 1.9815259122903974,
+    "median_abs_D0_vs_loudest": 1.8900000000000006,
+    "within4_audio_rule": 0.7307692307692307,
+    "within4_loudest": 0.7564102564102564
+  },
+  "detectors": {
+    "D0": {
+      "median_abs_all": 3.33,
+      "median_abs_P1": 2.0,
+      "median_abs_P2": 9.19,
+      "within4_all": 0.527,
+      "within4_P1": 0.713,
+      "within4_P2": 0.309
+    },
+    "D1": {
+      "median_abs_all": 2.43,
+      "median_abs_P1": 1.9,
+      "median_abs_P2": 4.1,
+      "within4_all": 0.628,
+      "within4_P1": 0.738,
+      "within4_P2": 0.5
+    },
+    "D2": {
+      "median_abs_all": 1.99,
+      "median_abs_P1": 1.4,
+      "median_abs_P2": 4.47,
+      "within4_all": 0.588,
+      "within4_P1": 0.688,
+      "within4_P2": 0.471
+    },
+    "D3": {
+      "median_abs_all": 3.01,
+      "median_abs_P1": 1.9,
+      "median_abs_P2": 6.03,
+      "within4_all": 0.547,
+      "within4_P1": 0.688,
+      "within4_P2": 0.382
+    }
+  },
+  "chosen": "D2",
+  "selection_rule": "lowest median |error| over all usable clips; not worse than D0 for P1",
+  "per_player_stroke_median_abs": {
+    "P1/backhand": {
+      "D0": 0.5,
+      "D1": 0.5,
+      "D2": 0.3,
+      "D3": 0.7
+    },
+    "P1/backhand2h": {
+      "D0": 0.6,
+      "D1": 0.6,
+      "D2": 0.3,
+      "D3": 0.6
+    },
+    "P1/bslice": {
+      "D0": 2.9,
+      "D1": 2.9,
+      "D2": 2.4,
+      "D3": 2.7
+    },
+    "P1/bvolley": {
+      "D0": 2.5,
+      "D1": 2.5,
+      "D2": 2.3,
+      "D3": 2.9
+    },
+    "P1/foreflat": {
+      "D0": 0.3,
+      "D1": 0.3,
+      "D2": 0.4,
+      "D3": 0.3
+    },
+    "P1/fslice": {
+      "D0": 1.1,
+      "D1": 1.1,
+      "D2": 0.8,
+      "D3": 1.1
+    },
+    "P1/fvolley": {
+      "D0": 2.3,
+      "D1": 2.3,
+      "D2": 5.3,
+      "D3": 2.3
+    },
+    "P1/serflat": {
+      "D0": 5.9,
+      "D1": 5.9,
+      "D2": 5.9,
+      "D3": 5.9
+    },
+    "P2/backhand": {
+      "D0": 0.5,
+      "D1": 0.5,
+      "D2": 0.5,
+      "D3": 0.8
+    },
+    "P2/backhand2h": {
+      "D0": 2.9,
+      "D1": 1.0,
+      "D2": 0.2,
+      "D3": 2.9
+    },
+    "P2/bslice": {
+      "D0": 8.8,
+      "D1": 8.8,
+      "D2": 8.8,
+      "D3": 3.8
+    },
+    "P2/bvolley": {
+      "D0": 15.3,
+      "D1": 15.3,
+      "D2": 17.2,
+      "D3": 12.3
+    },
+    "P2/foreflat": {
+      "D0": 9.4,
+      "D1": 2.7,
+      "D2": 1.8,
+      "D3": 5.8
+    },
+    "P2/foreopen": {
+      "D0": 8.8,
+      "D1": 2.6,
+      "D2": 0.8,
+      "D3": 4.8
+    },
+    "P2/fslice": {
+      "D0": 3.0,
+      "D1": 2.1,
+      "D2": 2.1,
+      "D3": 3.0
+    },
+    "P2/fvolley": {
+      "D0": 25.4,
+      "D1": 25.4,
+      "D2": 24.4,
+      "D3": 23.4
+    },
+    "P2/serflat": {
+      "D0": 18.5,
+      "D1": 11.4,
+      "D2": 13.1,
+      "D3": 16.1
+    }
+  }
+}

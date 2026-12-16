@@ -1,0 +1,36 @@
+# StrokeSense, Python 3.12. Versions are those of the environment that produced the results (uv venv, Windows 11).
+# Install PyTorch first, from the index that matches your hardware (see README):
+#   uv pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu130   (NVIDIA, CUDA 13 driver)
+#   uv pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu     (CPU only)
+# then:  uv pip install -r requirements.txt
+# and, for pose extraction only:  uv pip install rtmlib==0.0.16 --no-deps
+
+# core (torch is pinned here too, so nothing upgrades it; install it from the right index first)
+torch==2.11.0
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+opencv-contrib-python==5.1.0.95
+tqdm==4.70.1
+pyyaml==6.0.4
+
+# pose extraction (RTMPose / ViTPose via rtmlib on onnxruntime, MediaPipe BlazePose)
+onnxruntime-gpu==1.32.0
+mediapipe==1.2.3
+
+# v1 analyses (integrated gradients, UMAP embedding)
+captum==0.9.0
+umap-learn==0.6.0
+
+# demo app
+gradio==6.32.0
+imageio-ffmpeg==0.8.2
+
+# notebook and tests
+jupyter==1.1.1
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+pytest==9.2.0

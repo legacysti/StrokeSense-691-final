@@ -1,0 +1,56 @@
+{
+  "config": "A_hip",
+  "input": "hip",
+  "clips": 300,
+  "models": "seed 0, folds 0-4 (held-out players)",
+  "randomisation": {
+    "bar": "median Spearman(trained, fully randomised) < 0.3",
+    "stages": [
+      "stroke_head",
+      "blocks.3",
+      "blocks.2",
+      "blocks.1",
+      "blocks.0",
+      "stem"
+    ],
+    "median_spearman_by_stage": [
+      0.506,
+      0.473,
+      0.447,
+      0.428,
+      0.431,
+      0.409
+    ],
+    "median_spearman_by_stage_without_hips": [
+      0.341,
+      0.298,
+      0.266,
+      0.243,
+      0.248,
+      0.201
+    ],
+    "fully_randomised": 0.409,
+    "passes": false
+  },
+  "deletion": {
+    "bar": "top-10% drop >= 2.0x random drop (hidden cells interpolated)",
+    "mean_drop_top": 0.1305,
+    "mean_drop_random": -0.0,
+    "ratio": null,
+    "passes": true,
+    "paired_difference_ci95": [
+      0.1058,
+      0.156
+    ],
+    "note": "a pass with a CI that touches 0, or a near-zero random drop, is a weak pass"
+  },
+  "baseline_descriptive": {
+    "hip_share_zero_baseline": 0.0141,
+    "hip_share_mean_pose_baseline": 0.0131,
+    "hip_share_if_uniform": 0.1176,
+    "median_spearman_zero_vs_mean_pose": 0.468
+  },
+  "gate": "heatmap localisation SKIPPED: use the targeted coach measures",
+  "device": "cuda",
+  "minutes": 0.1
+}

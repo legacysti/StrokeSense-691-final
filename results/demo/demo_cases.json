@@ -1,0 +1,423 @@
+{
+ "source": "scripts/export_demo_cases.py from results/demo_cache_final (numbers only)",
+ "app": {
+  "file": "scripts/demo_final.py",
+  "port": 7865,
+  "server": "127.0.0.1",
+  "share": false,
+  "low_conf": 0.5225,
+  "models": "models/final encoder_s0..s4, untuned, raw-probability ensemble"
+ },
+ "gallery": [
+  {
+   "clip": "court/1000014300",
+   "label": "P1 (pro) · flat forehand",
+   "acted_fault": false,
+   "truth": "foreflat",
+   "pred": "foreflat",
+   "top3": [
+    [
+     "foreflat",
+     0.8707
+    ],
+    [
+     "backhand",
+     0.0431
+    ],
+    [
+     "foreopen",
+     0.0336
+    ]
+   ],
+   "confidence": 0.8707,
+   "uncertain": false,
+   "style": 0.993,
+   "pose_agreement": 0.969,
+   "fps": 60.0,
+   "window_s": 3.2,
+   "coach": {
+    "kind": "turn",
+    "stroke": "foreflat",
+    "turn_deg": 110.6,
+    "text": "back showing"
+   },
+   "contact": "Contact: marked by the coach, blind to the sound and the fault label. Check from the true stroke."
+  },
+  {
+   "clip": "court/1000014395",
+   "label": "mo (semi-pro) · flat forehand",
+   "acted_fault": false,
+   "truth": "foreflat",
+   "pred": "foreflat",
+   "top3": [
+    [
+     "foreflat",
+     0.8723
+    ],
+    [
+     "serkick",
+     0.0311
+    ],
+    [
+     "foreopen",
+     0.0217
+    ]
+   ],
+   "confidence": 0.8723,
+   "uncertain": false,
+   "style": 0.071,
+   "pose_agreement": 0.974,
+   "fps": 60.0,
+   "window_s": 3.72,
+   "coach": {
+    "kind": "turn",
+    "stroke": "foreflat",
+    "turn_deg": 99.4,
+    "text": "side-on, back not showing"
+   },
+   "contact": "Contact: marked by the coach, blind to the sound and the fault label. Check from the true stroke."
+  },
+  {
+   "clip": "court/1000014328",
+   "label": "P1 · one-handed backhand",
+   "acted_fault": false,
+   "truth": "backhand",
+   "pred": "backhand",
+   "top3": [
+    [
+     "backhand",
+     0.9718
+    ],
+    [
+     "serkick",
+     0.0054
+    ],
+    [
+     "bvolley",
+     0.0052
+    ]
+   ],
+   "confidence": 0.9718,
+   "uncertain": false,
+   "style": 0.857,
+   "pose_agreement": 0.965,
+   "fps": 60.0,
+   "window_s": 3.77,
+   "coach": {
+    "kind": "turn",
+    "stroke": "backhand",
+    "turn_deg": 126.0,
+    "text": "back showing"
+   },
+   "contact": "Contact: marked by the coach, blind to the sound and the fault label. Check from the true stroke."
+  },
+  {
+   "clip": "court/1000014471",
+   "label": "mo · two-handed backhand",
+   "acted_fault": false,
+   "truth": "backhand2h",
+   "pred": "backhand2h",
+   "top3": [
+    [
+     "backhand2h",
+     0.9311
+    ],
+    [
+     "foreflat",
+     0.0194
+    ],
+    [
+     "bslice",
+     0.0159
+    ]
+   ],
+   "confidence": 0.9311,
+   "uncertain": false,
+   "style": 0.759,
+   "pose_agreement": 0.969,
+   "fps": 60.0,
+   "window_s": 2.78,
+   "coach": {
+    "kind": "turn",
+    "stroke": "backhand2h",
+    "turn_deg": 124.6,
+    "text": "back showing"
+   },
+   "contact": "Contact: marked by the coach, blind to the sound and the fault label. Check from the true stroke."
+  },
+  {
+   "clip": "court/1000014514",
+   "label": "mo · backhand slice",
+   "acted_fault": false,
+   "truth": "bslice",
+   "pred": "backhand",
+   "top3": [
+    [
+     "backhand",
+     0.9603
+    ],
+    [
+     "bslice",
+     0.0086
+    ],
+    [
+     "serkick",
+     0.008
+    ]
+   ],
+   "confidence": 0.9603,
+   "uncertain": false,
+   "style": 0.828,
+   "pose_agreement": 0.967,
+   "fps": 60.0,
+   "window_s": 2.83,
+   "coach": {
+    "kind": "turn",
+    "stroke": "bslice",
+    "turn_deg": 106.8,
+    "text": "side-on, back not showing"
+   },
+   "contact": "Contact: marked by the coach, blind to the sound and the fault label. Check from the true stroke."
+  },
+  {
+   "clip": "court/1000014583",
+   "label": "P1 · flat serve",
+   "acted_fault": false,
+   "truth": "serflat",
+   "pred": "serflat",
+   "top3": [
+    [
+     "serflat",
+     0.8374
+    ],
+    [
+     "serslice",
+     0.0755
+    ],
+    [
+     "serkick",
+     0.0701
+    ]
+   ],
+   "confidence": 0.8374,
+   "uncertain": false,
+   "style": 0.922,
+   "pose_agreement": 0.965,
+   "fps": 60.0,
+   "window_s": 5.08,
+   "coach": {
+    "kind": "serve",
+    "stroke": "serflat",
+    "serve_contact_raw": 187,
+    "elbow_deg": 170.4,
+    "reach": 1.1,
+    "arm_from_vertical": 30.9,
+    "text": "good contact"
+   },
+   "contact": "Contact: marked by the coach, blind to the sound and the fault label. Check from the true stroke."
+  },
+  {
+   "clip": "court/1000014407",
+   "label": "mo · flat forehand, no unit turn",
+   "acted_fault": true,
+   "truth": "foreflat",
+   "pred": "backhand",
+   "top3": [
+    [
+     "backhand",
+     0.4313
+    ],
+    [
+     "foreopen",
+     0.2236
+    ],
+    [
+     "fvolley",
+     0.0705
+    ]
+   ],
+   "confidence": 0.4313,
+   "uncertain": true,
+   "style": 0.007,
+   "pose_agreement": 0.977,
+   "fps": 60.0,
+   "window_s": 4.02,
+   "coach": {
+    "kind": "turn",
+    "stroke": "foreflat",
+    "turn_deg": 41.6,
+    "text": "didn't reach side-on"
+   },
+   "contact": "Contact: marked by the coach, blind to the sound and the fault label. Check from the true stroke."
+  },
+  {
+   "clip": "court/1000014490",
+   "label": "mo · two-handed backhand, late contact",
+   "acted_fault": true,
+   "truth": "backhand2h",
+   "pred": "backhand2h",
+   "top3": [
+    [
+     "backhand2h",
+     0.8858
+    ],
+    [
+     "bslice",
+     0.0397
+    ],
+    [
+     "foreflat",
+     0.0224
+    ]
+   ],
+   "confidence": 0.8858,
+   "uncertain": false,
+   "style": 0.26,
+   "pose_agreement": 0.969,
+   "fps": 60.0,
+   "window_s": 3.1,
+   "coach": {
+    "kind": "turn",
+    "stroke": "backhand2h",
+    "turn_deg": 119.8,
+    "text": "back showing"
+   },
+   "contact": "Contact: marked by the coach, blind to the sound and the fault label. Check from the true stroke."
+  },
+  {
+   "clip": "court/1000014636",
+   "label": "mo · flat serve, too-low contact",
+   "acted_fault": true,
+   "truth": "serflat",
+   "pred": "serslice",
+   "top3": [
+    [
+     "serslice",
+     0.5531
+    ],
+    [
+     "serkick",
+     0.1886
+    ],
+    [
+     "serflat",
+     0.1607
+    ]
+   ],
+   "confidence": 0.5531,
+   "uncertain": false,
+   "style": 0.421,
+   "pose_agreement": 0.976,
+   "fps": 30.0,
+   "window_s": 3.37,
+   "coach": {
+    "kind": "serve",
+    "stroke": "serflat",
+    "serve_contact_raw": 50,
+    "elbow_deg": 112.6,
+    "reach": 0.7,
+    "arm_from_vertical": 29.4,
+    "text": "poor contact: arm bent"
+   },
+   "contact": "Contact: marked by the coach, blind to the sound and the fault label. Check from the true stroke."
+  }
+ ],
+ "night_clip_trims": [
+  {
+   "run": "20261201-120208",
+   "truth": null,
+   "pred": "foreopen",
+   "top3": [
+    [
+     "foreopen",
+     0.3322
+    ],
+    [
+     "foreflat",
+     0.1965
+    ],
+    [
+     "backhand",
+     0.0919
+    ]
+   ],
+   "confidence": 0.3322,
+   "uncertain": true,
+   "style": 0.872,
+   "pose_agreement": 0.957,
+   "fps": 60.0,
+   "window_s": 3.0,
+   "coach": {
+    "kind": "turn",
+    "stroke": "foreopen",
+    "turn_deg": 103.8,
+    "text": "side-on, back not showing"
+   },
+   "contact": "Upload: contact confirmed by the user; check from the predicted stroke."
+  },
+  {
+   "run": "20261201-120236",
+   "truth": null,
+   "pred": "foreopen",
+   "top3": [
+    [
+     "foreopen",
+     0.3847
+    ],
+    [
+     "foreflat",
+     0.1773
+    ],
+    [
+     "backhand",
+     0.1057
+    ]
+   ],
+   "confidence": 0.3847,
+   "uncertain": true,
+   "style": 0.878,
+   "pose_agreement": 0.956,
+   "fps": 60.0,
+   "window_s": 3.0,
+   "coach": {
+    "kind": "turn",
+    "stroke": "foreopen",
+    "turn_deg": 108.2,
+    "text": "side-on, back not showing"
+   },
+   "contact": "Upload: contact from the pose (D2, shifted 1.7 frames earlier); check from the predicted stroke."
+  },
+  {
+   "run": "20261202-233045",
+   "truth": null,
+   "pred": "foreflat",
+   "top3": [
+    [
+     "foreflat",
+     0.485
+    ],
+    [
+     "foreopen",
+     0.124
+    ],
+    [
+     "backhand",
+     0.0759
+    ]
+   ],
+   "confidence": 0.485,
+   "uncertain": true,
+   "style": 0.726,
+   "pose_agreement": 0.954,
+   "fps": 60.0,
+   "window_s": 3.0,
+   "coach": {
+    "kind": "turn",
+    "stroke": "foreflat",
+    "turn_deg": 109.4,
+    "text": "side-on, back not showing"
+   },
+   "contact": "Upload: contact from the pose (D2, shifted 1.7 frames earlier); check from the predicted stroke."
+  }
+ ]
+}

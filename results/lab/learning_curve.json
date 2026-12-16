@@ -1,0 +1,12 @@
+{
+  "acc_by_frac": {
+    "0.25": 0.6192,
+    "0.5": 0.6647,
+    "0.75": 0.6904,
+    "1.0": 0.6963
+  },
+  "gain_75_to_100": 0.0059,
+  "threshold": 0.02,
+  "verdict": "model-limited",
+  "full_config": "A_hip"
+}

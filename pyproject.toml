@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "strokesense"
+version = "0.1.0"
+description = "Tennis stroke type and skill recognition from THETIS to real courts"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "opencv-contrib-python>=4.9",  # contrib only: mediapipe needs it, and two cv2 builds collide
+    "tqdm",
+    "pyyaml",
+    "scikit-learn>=1.4",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+# Pose extraction. Installed separately, see README:
+#   torch==2.11.0 from the cu130 index, and rtmlib==0.0.16 with --no-deps
+#   (rtmlib pins CPU onnxruntime + opencv-python, which collide with the packages below).
+# CUDA must match: onnxruntime-gpu >=1.27 is built for CUDA 13, so torch must be the cu130 build.
+pose = [
+    "onnxruntime-gpu>=1.27",
+    "mediapipe>=0.10.14",
+]
+train = ["optuna>=3.6", "umap-learn>=0.5", "captum>=0.7"]
+demo = ["gradio>=5", "imageio-ffmpeg>=0.5"]  # bundled ffmpeg: H.264 overlays without a system ffmpeg
+dev = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/strokesense"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
